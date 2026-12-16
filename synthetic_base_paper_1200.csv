@@ -1,0 +1,1201 @@
+Student_ID,Stream_Track,Mathematics,Physics,Chemistry,Biology,Computer_Science,English,Aggregate_Percentage,Assigned_Course,Academic_Outcome,Enrollment_Probability,Enrollment_Status
+1001,BiPC,39,60,72,61,49,97,63.0,B.Sc Chemistry,Success,73,Not Enrolled
+1002,BiPC,37,47,82,97,36,63,60.33,B.Sc Chemistry,Success,63,Enrolled
+1003,BiPC,53,59,81,94,63,67,69.5,B.Sc Chemistry,Failure,81,Enrolled
+1004,General,77,71,67,53,59,98,70.83,B.Sc Mathematics,Success,83,Enrolled
+1005,MPC,99,67,80,60,66,52,70.67,B.Sc Mathematics,Failure,69,Enrolled
+1006,General,74,55,85,80,68,89,75.17,B.Sc Chemistry,Failure,80,Enrolled
+1007,MPC,49,47,84,59,64,68,61.83,BCA,Failure,84,Not Enrolled
+1008,General,74,67,79,63,90,60,72.17,B.Sc Computer Science,Success,74,Enrolled
+1009,MPC,88,86,46,55,88,60,70.5,B.Sc Computer Science,Success,60,Enrolled
+1010,BiPC,42,89,95,77,70,93,77.67,B.Sc Chemistry,Success,87,Enrolled
+1011,MPC,97,47,93,47,70,67,70.17,BCA,Success,78,Not Enrolled
+1012,BiPC,47,86,68,80,66,91,73.0,B.Sc Biotechnology,Success,74,Enrolled
+1013,MPC,80,79,58,53,97,77,74.0,B.Sc Computer Science,Failure,72,Enrolled
+1014,MPC,53,77,73,59,55,53,61.67,BCA,Failure,53,Enrolled
+1015,MPC,88,72,80,47,54,74,69.17,B.Sc Mathematics,Failure,51,Enrolled
+1016,MPC,80,45,85,38,96,93,72.83,B.Sc Computer Science,Failure,62,Not Enrolled
+1017,BiPC,40,63,62,81,62,79,64.5,B.Sc Biotechnology,Success,57,Not Enrolled
+1018,BiPC,62,77,66,92,41,90,71.33,B.Sc Physics,Success,80,Enrolled
+1019,BiPC,65,55,78,69,69,83,69.83,B.Sc Chemistry,Failure,68,Enrolled
+1020,BiPC,36,64,78,67,50,65,60.0,B.Sc Chemistry,Failure,49,Not Enrolled
+1021,MPC,76,97,46,52,98,58,71.17,B.Sc Computer Science,Success,79,Enrolled
+1022,BiPC,65,83,88,76,62,63,72.83,B.Sc Physics,Failure,78,Enrolled
+1023,BiPC,49,87,80,79,58,83,72.67,B.Sc Chemistry,Success,80,Enrolled
+1024,MPC,46,82,77,53,64,64,64.33,BCA,Success,62,Not Enrolled
+1025,MPC,49,47,63,51,54,65,54.83,B.Sc Information Technology,Failure,51,Enrolled
+1026,BiPC,60,75,91,96,50,80,75.33,B.Sc Physics,Failure,82,Enrolled
+1027,MPC,72,67,69,49,76,96,71.5,B.Sc Computer Science,Success,54,Not Enrolled
+1028,BiPC,60,91,80,63,56,56,67.67,B.Sc Physics,Success,77,Enrolled
+1029,MPC,72,56,59,42,79,54,60.33,B.Sc Computer Science,Failure,43,Not Enrolled
+1030,BiPC,37,79,96,63,35,98,68.0,B.Sc Chemistry,Failure,72,Enrolled
+1031,BiPC,47,48,80,73,45,50,57.17,B.Sc Chemistry,Failure,53,Enrolled
+1032,BiPC,56,72,73,89,70,95,75.83,B.Sc Chemistry,Success,91,Enrolled
+1033,MPC,48,82,89,36,84,97,72.67,BCA,Success,83,Enrolled
+1034,BiPC,37,48,65,93,67,61,61.83,B.Sc Biotechnology,Success,52,Enrolled
+1035,General,75,57,86,77,65,88,74.67,B.Sc Chemistry,Success,86,Enrolled
+1036,BiPC,41,65,88,96,51,92,72.17,B.Sc Chemistry,Failure,68,Enrolled
+1037,MPC,87,86,61,45,79,98,76.0,B.Sc Computer Science,Failure,74,Enrolled
+1038,BiPC,41,49,61,96,69,82,66.33,B.Sc Biotechnology,Success,49,Not Enrolled
+1039,General,65,73,68,68,60,84,69.67,B.Sc Physics,Failure,64,Enrolled
+1040,General,91,83,50,75,92,69,76.67,B.Sc Computer Science,Failure,74,Enrolled
+1041,General,66,57,56,49,85,67,63.33,B.Sc Computer Science,Success,62,Enrolled
+1042,MPC,88,85,96,51,66,81,77.83,B.Sc Mathematics,Success,80,Not Enrolled
+1043,MPC,85,72,95,36,67,50,67.5,B.Sc Mathematics,Success,66,Enrolled
+1044,General,60,78,85,75,77,50,70.83,B.Sc Computer Science,Success,62,Not Enrolled
+1045,BiPC,53,47,89,69,58,85,66.83,B.Sc Chemistry,Success,58,Enrolled
+1046,MPC,95,47,64,56,63,65,65.0,BCA,Failure,70,Enrolled
+1047,BiPC,64,92,94,86,44,65,74.17,B.Sc Physics,Failure,77,Not Enrolled
+1048,General,76,51,61,66,71,92,69.5,BCA,Failure,87,Enrolled
+1049,MPC,95,89,48,62,74,52,70.0,B.Sc Mathematics,Failure,74,Enrolled
+1050,General,79,72,69,54,64,51,64.83,B.Sc Mathematics,Failure,44,Enrolled
+1051,MPC,49,94,59,55,72,82,68.5,BCA,Success,82,Not Enrolled
+1052,BiPC,53,61,62,61,46,66,58.17,B.Sc Information Technology,Success,57,Not Enrolled
+1053,MPC,95,65,69,51,88,57,70.83,B.Sc Computer Science,Success,58,Enrolled
+1054,MPC,90,72,42,64,83,84,72.5,B.Sc Computer Science,Failure,73,Not Enrolled
+1055,BiPC,65,72,78,72,39,92,69.67,B.Sc Physics,Failure,83,Enrolled
+1056,BiPC,56,77,74,67,54,76,67.33,B.Sc Chemistry,Success,81,Enrolled
+1057,BiPC,56,87,81,72,59,97,75.33,B.Sc Chemistry,Failure,75,Enrolled
+1058,MPC,80,98,42,44,69,63,66.0,B.Sc Mathematics,Success,62,Enrolled
+1059,BiPC,51,73,83,89,48,80,70.67,B.Sc Chemistry,Failure,80,Not Enrolled
+1060,BiPC,37,77,73,65,56,98,67.67,B.Sc Chemistry,Success,81,Enrolled
+1061,General,59,51,52,70,65,89,64.33,B.Sc Biotechnology,Failure,62,Enrolled
+1062,MPC,85,81,54,57,95,74,74.33,B.Sc Computer Science,Success,68,Enrolled
+1063,BiPC,40,72,61,60,49,94,62.67,B.Sc Information Technology,Failure,56,Enrolled
+1064,MPC,99,52,71,60,58,79,69.83,B.Sc Chemistry,Failure,65,Not Enrolled
+1065,BiPC,48,91,94,88,67,85,78.83,B.Sc Chemistry,Success,89,Enrolled
+1066,General,78,66,65,57,90,83,73.17,B.Sc Computer Science,Success,80,Enrolled
+1067,MPC,90,63,57,45,67,70,65.33,BCA,Failure,76,Enrolled
+1068,MPC,69,89,51,41,95,54,66.5,B.Sc Computer Science,Success,69,Enrolled
+1069,BiPC,63,71,68,63,59,87,68.5,B.Sc Physics,Failure,78,Enrolled
+1070,General,86,74,80,62,50,69,70.17,B.Sc Mathematics,Failure,65,Not Enrolled
+1071,General,76,84,84,54,88,81,77.83,B.Sc Computer Science,Success,77,Enrolled
+1072,MPC,66,87,85,58,75,60,71.83,B.Sc Computer Science,Failure,80,Not Enrolled
+1073,General,84,51,75,76,87,92,77.5,B.Sc Computer Science,Success,73,Enrolled
+1074,MPC,74,56,45,47,66,70,59.67,BCA,Success,82,Enrolled
+1075,BiPC,61,71,72,84,51,55,65.67,B.Sc Physics,Failure,44,Not Enrolled
+1076,MPC,67,59,83,59,54,91,68.83,B.Sc Information Technology,Success,81,Enrolled
+1077,MPC,98,46,81,42,59,58,64.0,BCA,Failure,76,Enrolled
+1078,General,79,66,73,78,60,88,74.0,B.Sc Mathematics,Failure,73,Enrolled
+1079,BiPC,64,51,74,70,36,69,60.67,B.Sc Chemistry,Failure,66,Not Enrolled
+1080,MPC,90,57,46,57,87,90,71.17,B.Sc Computer Science,Success,44,Not Enrolled
+1081,MPC,88,83,93,60,57,86,77.83,B.Sc Mathematics,Failure,78,Enrolled
+1082,MPC,68,49,74,45,91,50,62.83,B.Sc Computer Science,Failure,58,Not Enrolled
+1083,MPC,68,85,95,57,79,59,73.83,B.Sc Computer Science,Success,81,Enrolled
+1084,General,67,89,84,69,80,77,77.67,B.Sc Computer Science,Failure,69,Enrolled
+1085,MPC,60,98,47,63,67,78,68.83,B.Sc Physics,Success,68,Enrolled
+1086,BiPC,62,46,76,84,66,70,67.33,B.Sc Chemistry,Success,69,Enrolled
+1087,BiPC,52,83,72,81,52,50,65.0,B.Sc Chemistry,Failure,78,Enrolled
+1088,MPC,71,76,77,42,98,94,76.33,B.Sc Computer Science,Success,75,Enrolled
+1089,MPC,46,50,60,47,64,94,60.17,BCA,Success,66,Not Enrolled
+1090,MPC,80,78,64,58,77,85,73.67,B.Sc Computer Science,Success,74,Enrolled
+1091,MPC,61,59,49,41,96,70,62.67,B.Sc Computer Science,Success,55,Enrolled
+1092,BiPC,43,58,67,71,65,96,66.67,B.Sc Biotechnology,Failure,78,Enrolled
+1093,BiPC,46,63,67,66,49,61,58.67,B.Sc Information Technology,Success,55,Not Enrolled
+1094,MPC,47,48,77,57,68,58,59.17,BCA,Failure,66,Not Enrolled
+1095,MPC,45,81,60,50,80,78,65.67,BCA,Success,74,Not Enrolled
+1096,MPC,75,52,94,47,54,81,67.17,B.Sc Information Technology,Success,59,Not Enrolled
+1097,MPC,54,96,78,37,69,65,66.5,BCA,Success,80,Enrolled
+1098,BiPC,49,78,69,99,59,78,72.0,B.Sc Biotechnology,Success,78,Enrolled
+1099,MPC,81,84,45,65,89,97,76.83,B.Sc Computer Science,Success,73,Not Enrolled
+1100,BiPC,42,50,97,76,45,61,61.83,B.Sc Chemistry,Failure,64,Enrolled
+1101,MPC,89,83,72,36,68,64,68.67,B.Sc Mathematics,Success,54,Enrolled
+1102,General,54,64,66,77,90,92,73.83,B.Sc Biotechnology,Failure,75,Enrolled
+1103,MPC,59,86,51,61,67,59,63.83,BCA,Success,72,Enrolled
+1104,MPC,92,97,78,49,68,57,73.5,B.Sc Mathematics,Success,67,Enrolled
+1105,MPC,62,77,76,49,81,55,66.67,B.Sc Computer Science,Failure,58,Not Enrolled
+1106,BiPC,42,46,71,98,40,93,65.0,B.Sc Chemistry,Failure,74,Enrolled
+1107,General,67,86,52,70,61,83,69.83,B.Sc Physics,Failure,88,Not Enrolled
+1108,MPC,82,72,82,37,81,80,72.33,B.Sc Computer Science,Success,69,Enrolled
+1109,BiPC,44,71,76,70,66,92,69.83,B.Sc Chemistry,Failure,78,Not Enrolled
+1110,BiPC,45,65,60,89,51,57,61.17,B.Sc Biotechnology,Failure,62,Enrolled
+1111,BiPC,48,79,97,60,64,53,66.83,B.Sc Chemistry,Success,53,Enrolled
+1112,BiPC,52,58,58,88,52,58,61.0,B.Sc Biotechnology,Failure,62,Enrolled
+1113,BiPC,57,85,56,67,50,60,62.5,B.Sc Information Technology,Success,68,Enrolled
+1114,MPC,59,98,49,65,79,57,67.83,BCA,Failure,92,Enrolled
+1115,General,68,82,67,70,76,80,73.83,B.Sc Computer Science,Success,67,Enrolled
+1116,MPC,83,77,89,62,58,54,70.5,B.Sc Mathematics,Success,74,Not Enrolled
+1117,MPC,95,77,59,44,50,96,70.17,B.Sc Mathematics,Success,70,Enrolled
+1118,General,81,59,78,70,84,72,74.0,B.Sc Computer Science,Success,57,Not Enrolled
+1119,MPC,65,57,86,53,65,74,66.67,BCA,Success,85,Enrolled
+1120,MPC,92,75,87,47,74,92,77.83,B.Sc Mathematics,Failure,84,Enrolled
+1121,MPC,47,53,74,45,87,56,60.33,BCA,Failure,78,Enrolled
+1122,BiPC,48,91,55,89,44,91,69.67,B.Sc Biotechnology,Failure,65,Enrolled
+1123,BiPC,55,84,76,76,60,55,67.67,B.Sc Chemistry,Failure,84,Not Enrolled
+1124,General,74,70,90,74,81,52,73.5,B.Sc Computer Science,Failure,54,Enrolled
+1125,BiPC,48,92,69,78,40,56,63.83,B.Sc Biotechnology,Failure,72,Enrolled
+1126,MPC,55,89,61,36,51,70,60.33,B.Sc Information Technology,Failure,83,Enrolled
+1127,MPC,54,60,75,53,76,93,68.5,BCA,Failure,72,Enrolled
+1128,MPC,69,84,85,50,65,87,73.33,B.Sc Physics,Success,75,Enrolled
+1129,MPC,61,87,42,63,79,68,66.67,B.Sc Computer Science,Failure,60,Enrolled
+1130,MPC,67,82,61,65,90,77,73.67,B.Sc Computer Science,Failure,64,Enrolled
+1131,MPC,69,75,48,47,65,86,65.0,B.Sc Physics,Success,55,Enrolled
+1132,BiPC,35,70,97,61,52,86,66.83,B.Sc Chemistry,Failure,73,Not Enrolled
+1133,General,88,81,68,78,64,72,75.17,B.Sc Mathematics,Success,67,Enrolled
+1134,MPC,93,91,91,56,92,58,80.17,B.Sc Computer Science,Success,80,Not Enrolled
+1135,BiPC,58,47,83,79,58,58,63.83,B.Sc Chemistry,Success,60,Enrolled
+1136,BiPC,63,53,67,71,69,73,66.0,B.Sc Biotechnology,Failure,82,Not Enrolled
+1137,General,66,80,68,47,71,79,68.5,B.Sc Physics,Failure,68,Enrolled
+1138,General,75,85,73,65,55,50,67.17,B.Sc Mathematics,Success,64,Enrolled
+1139,MPC,92,88,58,47,87,90,77.0,B.Sc Computer Science,Failure,79,Enrolled
+1140,MPC,46,84,77,64,70,89,71.67,B.Sc Chemistry,Success,67,Enrolled
+1141,General,69,76,57,42,58,52,59.0,B.Sc Physics,Success,65,Enrolled
+1142,MPC,79,53,66,46,79,92,69.17,B.Sc Computer Science,Failure,75,Enrolled
+1143,BiPC,61,71,64,97,41,81,69.17,B.Sc Physics,Failure,60,Not Enrolled
+1144,MPC,89,68,55,49,78,65,67.33,B.Sc Computer Science,Failure,62,Enrolled
+1145,BiPC,47,67,96,94,38,67,68.17,B.Sc Chemistry,Success,76,Enrolled
+1146,General,79,55,63,80,91,88,76.0,B.Sc Computer Science,Failure,78,Enrolled
+1147,MPC,53,95,78,37,63,98,70.67,BCA,Success,72,Enrolled
+1148,General,64,71,59,40,88,67,64.83,B.Sc Computer Science,Failure,42,Enrolled
+1149,MPC,61,96,53,56,57,51,62.33,B.Sc Physics,Success,72,Enrolled
+1150,BiPC,43,46,75,97,46,53,60.0,B.Sc Chemistry,Success,67,Enrolled
+1151,MPC,49,75,70,46,99,82,70.17,BCA,Failure,83,Enrolled
+1152,MPC,84,47,88,64,100,92,79.17,B.Sc Computer Science,Success,78,Enrolled
+1153,General,53,80,75,83,77,56,70.67,B.Sc Chemistry,Success,71,Not Enrolled
+1154,MPC,50,65,80,37,59,58,58.17,BCA,Success,70,Enrolled
+1155,BiPC,44,83,79,80,68,79,72.17,B.Sc Chemistry,Success,81,Enrolled
+1156,BiPC,58,86,96,67,70,63,73.33,B.Sc Chemistry,Success,74,Not Enrolled
+1157,MPC,97,74,67,58,76,56,71.33,B.Sc Computer Science,Success,82,Enrolled
+1158,MPC,54,88,72,37,54,55,60.0,B.Sc Information Technology,Success,69,Enrolled
+1159,BiPC,52,48,90,68,70,71,66.5,B.Sc Chemistry,Failure,61,Enrolled
+1160,General,77,53,68,59,88,72,69.5,B.Sc Computer Science,Success,70,Enrolled
+1161,MPC,75,59,96,46,56,85,69.5,BCA,Success,73,Not Enrolled
+1162,BiPC,35,84,90,87,70,88,75.67,B.Sc Chemistry,Failure,86,Enrolled
+1163,MPC,56,62,86,44,98,71,69.5,BCA,Success,87,Enrolled
+1164,MPC,87,70,46,58,59,90,68.33,B.Sc Mathematics,Failure,60,Enrolled
+1165,BiPC,40,74,81,84,56,73,68.0,B.Sc Chemistry,Success,81,Enrolled
+1166,General,88,55,53,50,59,98,67.17,BCA,Failure,81,Enrolled
+1167,MPC,87,72,73,49,88,76,74.17,B.Sc Computer Science,Success,77,Enrolled
+1168,MPC,72,52,60,56,93,87,70.0,B.Sc Computer Science,Success,81,Enrolled
+1169,MPC,70,83,45,41,50,69,59.67,B.Sc Physics,Failure,61,Not Enrolled
+1170,BiPC,50,52,75,78,35,97,64.5,B.Sc Chemistry,Success,62,Enrolled
+1171,BiPC,37,80,87,74,57,75,68.33,B.Sc Chemistry,Failure,66,Enrolled
+1172,MPC,49,65,78,53,77,75,66.17,BCA,Failure,71,Enrolled
+1173,MPC,46,65,52,49,89,94,65.83,BCA,Failure,77,Enrolled
+1174,General,65,77,87,73,75,55,72.0,B.Sc Computer Science,Success,70,Enrolled
+1175,MPC,66,94,52,51,54,90,67.83,B.Sc Physics,Success,76,Enrolled
+1176,General,72,72,59,46,65,59,62.17,B.Sc Physics,Success,75,Enrolled
+1177,MPC,93,86,46,65,61,90,73.5,B.Sc Mathematics,Success,75,Not Enrolled
+1178,BiPC,62,81,98,88,55,90,79.0,B.Sc Physics,Success,91,Enrolled
+1179,BiPC,46,82,72,79,38,82,66.5,B.Sc Chemistry,Success,70,Enrolled
+1180,MPC,68,98,60,55,54,55,65.0,B.Sc Physics,Failure,89,Enrolled
+1181,BiPC,45,73,57,95,47,88,67.5,B.Sc Biotechnology,Success,77,Enrolled
+1182,MPC,51,96,95,57,71,55,70.83,BCA,Success,76,Enrolled
+1183,MPC,73,73,75,54,83,60,69.67,B.Sc Computer Science,Success,52,Not Enrolled
+1184,MPC,94,66,85,36,88,90,76.5,B.Sc Computer Science,Success,76,Enrolled
+1185,MPC,88,69,60,58,66,92,72.17,B.Sc Mathematics,Failure,71,Enrolled
+1186,MPC,50,82,84,64,59,72,68.5,B.Sc Chemistry,Success,80,Enrolled
+1187,BiPC,44,90,93,68,40,85,70.0,B.Sc Chemistry,Success,80,Enrolled
+1188,General,92,83,55,82,91,77,80.0,B.Sc Computer Science,Success,76,Enrolled
+1189,MPC,58,66,91,41,81,64,66.83,BCA,Failure,71,Enrolled
+1190,MPC,95,51,74,52,99,97,78.0,B.Sc Computer Science,Failure,59,Enrolled
+1191,MPC,94,84,50,47,88,59,70.33,B.Sc Computer Science,Success,60,Not Enrolled
+1192,BiPC,46,47,83,70,61,93,66.67,B.Sc Chemistry,Failure,79,Not Enrolled
+1193,BiPC,44,79,69,88,50,80,68.33,B.Sc Biotechnology,Failure,74,Enrolled
+1194,BiPC,59,74,83,96,53,74,73.17,B.Sc Chemistry,Success,69,Enrolled
+1195,MPC,57,96,80,62,58,66,69.83,B.Sc Chemistry,Success,78,Enrolled
+1196,MPC,51,90,96,62,83,57,73.17,B.Sc Chemistry,Success,82,Enrolled
+1197,MPC,77,54,95,37,77,64,67.33,B.Sc Computer Science,Failure,51,Not Enrolled
+1198,General,76,53,75,63,82,65,69.0,B.Sc Computer Science,Success,64,Enrolled
+1199,MPC,65,51,95,55,95,71,72.0,B.Sc Computer Science,Failure,67,Enrolled
+1200,MPC,98,75,86,59,58,95,78.5,B.Sc Mathematics,Success,71,Enrolled
+1201,General,51,66,63,75,59,96,68.33,B.Sc Biotechnology,Failure,75,Enrolled
+1202,BiPC,42,52,74,75,38,76,59.5,B.Sc Chemistry,Failure,69,Enrolled
+1203,MPC,98,76,80,35,84,90,77.17,B.Sc Computer Science,Success,82,Enrolled
+1204,MPC,72,45,81,42,72,86,66.33,BCA,Success,85,Enrolled
+1205,MPC,68,49,75,51,84,82,68.17,B.Sc Computer Science,Failure,46,Enrolled
+1206,BiPC,46,61,78,84,36,54,59.83,B.Sc Chemistry,Success,54,Not Enrolled
+1207,BiPC,46,53,76,97,37,84,65.5,B.Sc Chemistry,Success,76,Enrolled
+1208,General,79,80,90,48,61,54,68.67,B.Sc Mathematics,Failure,74,Not Enrolled
+1209,MPC,57,47,92,63,62,52,62.17,B.Sc Chemistry,Success,72,Enrolled
+1210,MPC,97,79,72,36,66,98,74.67,B.Sc Mathematics,Failure,94,Enrolled
+1211,General,53,71,67,63,57,77,64.67,BCA,Failure,80,Enrolled
+1212,General,74,71,61,84,81,81,75.33,B.Sc Computer Science,Success,80,Enrolled
+1213,MPC,50,91,69,48,55,88,66.83,BCA,Failure,85,Enrolled
+1214,MPC,51,50,62,44,92,69,61.33,BCA,Failure,78,Enrolled
+1215,MPC,73,67,70,58,52,72,65.33,B.Sc Information Technology,Failure,68,Enrolled
+1216,BiPC,46,87,59,63,60,82,66.17,BCA,Failure,83,Enrolled
+1217,General,59,88,78,48,52,54,63.17,B.Sc Information Technology,Success,60,Not Enrolled
+1218,MPC,81,47,80,56,59,78,66.83,BCA,Failure,76,Enrolled
+1219,BiPC,47,78,63,96,58,70,68.67,B.Sc Biotechnology,Failure,68,Enrolled
+1220,MPC,92,56,73,47,83,85,72.67,B.Sc Computer Science,Success,68,Not Enrolled
+1221,BiPC,41,63,94,73,66,57,65.67,B.Sc Chemistry,Success,87,Enrolled
+1222,MPC,90,73,47,65,93,70,73.0,B.Sc Computer Science,Failure,48,Not Enrolled
+1223,BiPC,60,55,74,78,46,73,64.33,B.Sc Chemistry,Failure,76,Enrolled
+1224,MPC,53,60,92,35,81,73,65.67,BCA,Failure,62,Enrolled
+1225,General,85,58,89,44,55,69,66.67,BCA,Success,74,Enrolled
+1226,BiPC,39,81,81,86,39,70,66.0,B.Sc Chemistry,Failure,81,Enrolled
+1227,BiPC,59,80,63,82,46,58,64.67,B.Sc Biotechnology,Success,68,Not Enrolled
+1228,MPC,52,78,51,40,69,60,58.33,BCA,Success,57,Not Enrolled
+1229,MPC,78,63,96,43,55,62,66.17,BCA,Failure,72,Enrolled
+1230,MPC,64,84,76,51,55,91,70.17,B.Sc Physics,Success,81,Not Enrolled
+1231,MPC,87,84,88,45,88,86,79.67,B.Sc Computer Science,Success,70,Not Enrolled
+1232,MPC,86,94,78,55,66,63,73.67,B.Sc Mathematics,Failure,77,Enrolled
+1233,BiPC,55,79,95,91,53,69,73.67,B.Sc Chemistry,Success,80,Not Enrolled
+1234,BiPC,40,49,84,79,38,78,61.33,B.Sc Chemistry,Failure,59,Enrolled
+1235,MPC,54,65,87,58,70,72,67.67,BCA,Failure,91,Enrolled
+1236,MPC,80,51,62,49,65,57,60.67,BCA,Success,77,Enrolled
+1237,MPC,63,69,81,42,76,60,65.17,B.Sc Computer Science,Failure,42,Not Enrolled
+1238,BiPC,49,76,65,72,67,81,68.33,B.Sc Biotechnology,Failure,74,Enrolled
+1239,MPC,70,77,71,41,65,87,68.5,B.Sc Physics,Success,69,Enrolled
+1240,BiPC,62,79,73,90,35,56,65.83,B.Sc Physics,Success,79,Not Enrolled
+1241,BiPC,36,47,78,85,60,86,65.33,B.Sc Chemistry,Failure,63,Enrolled
+1242,MPC,69,77,70,52,98,67,72.17,B.Sc Computer Science,Failure,66,Enrolled
+1243,BiPC,60,70,61,68,58,71,64.67,B.Sc Physics,Failure,75,Enrolled
+1244,MPC,83,77,67,36,82,52,66.17,B.Sc Computer Science,Success,68,Not Enrolled
+1245,General,83,79,59,72,88,58,73.17,B.Sc Computer Science,Success,56,Not Enrolled
+1246,MPC,84,92,95,53,69,71,77.33,B.Sc Mathematics,Success,76,Enrolled
+1247,BiPC,46,75,74,96,36,71,66.33,B.Sc Chemistry,Failure,68,Not Enrolled
+1248,BiPC,65,75,93,61,51,91,72.67,B.Sc Physics,Failure,74,Not Enrolled
+1249,BiPC,51,75,92,63,45,90,69.33,B.Sc Chemistry,Failure,87,Enrolled
+1250,MPC,97,88,57,53,52,94,73.5,B.Sc Mathematics,Success,78,Enrolled
+1251,MPC,54,71,86,48,63,82,67.33,BCA,Failure,68,Not Enrolled
+1252,General,53,58,83,75,63,70,67.0,B.Sc Chemistry,Failure,80,Enrolled
+1253,MPC,56,74,76,52,71,72,66.83,BCA,Failure,90,Enrolled
+1254,BiPC,65,75,94,76,47,65,70.33,B.Sc Physics,Success,84,Enrolled
+1255,General,69,68,63,60,81,80,70.17,B.Sc Computer Science,Success,48,Not Enrolled
+1256,BiPC,47,52,73,77,69,75,65.5,B.Sc Chemistry,Failure,67,Not Enrolled
+1257,General,68,52,68,62,55,78,63.83,BCA,Failure,84,Enrolled
+1258,MPC,97,79,59,57,85,67,74.0,B.Sc Computer Science,Success,62,Enrolled
+1259,BiPC,42,87,58,75,68,90,70.0,B.Sc Biotechnology,Success,78,Enrolled
+1260,MPC,75,51,85,39,99,50,66.5,B.Sc Computer Science,Failure,67,Not Enrolled
+1261,MPC,86,75,72,41,91,98,77.17,B.Sc Computer Science,Failure,64,Enrolled
+1262,BiPC,52,81,96,65,49,97,73.33,B.Sc Chemistry,Failure,79,Not Enrolled
+1263,General,61,76,61,65,52,81,66.0,B.Sc Physics,Success,42,Not Enrolled
+1264,General,68,52,50,76,69,88,67.17,B.Sc Biotechnology,Success,61,Not Enrolled
+1265,MPC,86,79,75,63,81,58,73.67,B.Sc Computer Science,Failure,66,Enrolled
+1266,MPC,52,66,52,49,96,91,67.67,BCA,Success,68,Enrolled
+1267,BiPC,40,88,91,78,47,89,72.17,B.Sc Chemistry,Failure,88,Not Enrolled
+1268,General,82,70,55,82,75,56,70.0,B.Sc Computer Science,Success,48,Enrolled
+1269,MPC,60,45,58,42,74,78,59.5,BCA,Failure,66,Not Enrolled
+1270,MPC,91,81,42,55,66,73,68.0,B.Sc Mathematics,Failure,69,Enrolled
+1271,MPC,64,55,67,51,93,95,70.83,B.Sc Computer Science,Failure,78,Enrolled
+1272,BiPC,42,84,78,78,49,58,64.83,B.Sc Chemistry,Failure,56,Enrolled
+1273,General,73,76,85,74,80,92,80.0,B.Sc Computer Science,Failure,84,Enrolled
+1274,BiPC,51,78,60,98,63,95,74.17,B.Sc Biotechnology,Success,79,Not Enrolled
+1275,MPC,98,80,74,53,62,84,75.17,B.Sc Mathematics,Success,68,Enrolled
+1276,BiPC,37,58,98,67,66,82,68.0,B.Sc Chemistry,Success,78,Enrolled
+1277,MPC,71,74,78,52,53,79,67.83,B.Sc Physics,Failure,76,Enrolled
+1278,MPC,61,97,42,41,97,87,70.83,B.Sc Computer Science,Success,59,Enrolled
+1279,BiPC,36,49,58,94,65,68,61.67,B.Sc Biotechnology,Failure,64,Not Enrolled
+1280,BiPC,62,69,78,86,63,74,72.0,B.Sc Chemistry,Success,75,Enrolled
+1281,BiPC,38,86,63,94,57,61,66.5,B.Sc Biotechnology,Failure,71,Enrolled
+1282,MPC,59,98,42,35,98,69,66.83,BCA,Success,83,Enrolled
+1283,MPC,69,97,56,49,65,72,68.0,B.Sc Physics,Success,85,Enrolled
+1284,General,57,52,76,41,89,65,63.33,BCA,Success,63,Enrolled
+1285,MPC,83,88,87,42,53,97,75.0,B.Sc Mathematics,Success,89,Enrolled
+1286,BiPC,42,77,63,63,53,96,65.67,B.Sc Information Technology,Failure,51,Not Enrolled
+1287,BiPC,56,64,70,80,44,83,66.17,B.Sc Chemistry,Success,71,Enrolled
+1288,MPC,82,92,53,56,90,77,75.0,B.Sc Computer Science,Success,76,Enrolled
+1289,MPC,86,87,66,51,100,70,76.67,B.Sc Computer Science,Failure,75,Enrolled
+1290,MPC,56,93,76,42,80,64,68.5,BCA,Success,75,Enrolled
+1291,General,53,85,76,75,76,83,74.67,B.Sc Chemistry,Success,80,Enrolled
+1292,MPC,86,50,70,37,73,84,66.67,BCA,Failure,74,Enrolled
+1293,MPC,88,83,80,62,52,54,69.83,B.Sc Mathematics,Success,65,Not Enrolled
+1294,BiPC,62,75,68,95,48,71,69.83,B.Sc Physics,Success,82,Not Enrolled
+1295,MPC,57,92,49,59,97,80,72.33,BCA,Failure,85,Enrolled
+1296,BiPC,59,80,70,85,55,68,69.5,B.Sc Chemistry,Success,70,Enrolled
+1297,MPC,61,68,74,49,81,56,64.83,B.Sc Computer Science,Failure,66,Not Enrolled
+1298,BiPC,48,68,68,80,55,52,61.83,B.Sc Biotechnology,Failure,67,Enrolled
+1299,MPC,61,80,79,58,87,76,73.5,B.Sc Computer Science,Success,76,Enrolled
+1300,MPC,81,98,57,52,81,91,76.67,B.Sc Computer Science,Failure,78,Enrolled
+1301,BiPC,49,92,96,91,66,60,75.67,B.Sc Chemistry,Failure,76,Enrolled
+1302,MPC,79,76,53,55,84,53,66.67,B.Sc Computer Science,Failure,53,Not Enrolled
+1303,MPC,97,87,45,35,98,76,73.0,B.Sc Computer Science,Success,75,Enrolled
+1304,MPC,54,45,55,49,82,73,59.67,BCA,Success,76,Enrolled
+1305,General,80,81,51,74,50,85,70.17,B.Sc Mathematics,Success,71,Enrolled
+1306,BiPC,61,46,73,94,67,94,72.5,B.Sc Chemistry,Failure,80,Not Enrolled
+1307,General,56,56,83,55,59,62,61.83,BCA,Failure,82,Enrolled
+1308,MPC,95,70,47,65,73,75,70.83,B.Sc Mathematics,Success,66,Enrolled
+1309,BiPC,37,50,98,79,37,75,62.67,B.Sc Chemistry,Success,73,Enrolled
+1310,MPC,45,89,52,50,55,77,61.33,BCA,Failure,70,Enrolled
+1311,General,56,83,52,53,64,94,67.0,BCA,Failure,77,Enrolled
+1312,MPC,49,88,59,53,84,92,70.83,BCA,Success,88,Not Enrolled
+1313,MPC,58,82,51,61,98,95,74.17,BCA,Failure,89,Not Enrolled
+1314,MPC,81,60,78,56,74,84,72.17,BCA,Success,88,Enrolled
+1315,MPC,89,91,47,58,82,72,73.17,B.Sc Computer Science,Success,79,Enrolled
+1316,General,71,88,89,65,88,70,78.5,B.Sc Computer Science,Success,75,Enrolled
+1317,General,81,64,72,64,85,77,73.83,B.Sc Computer Science,Success,75,Enrolled
+1318,MPC,94,84,60,57,65,54,69.0,B.Sc Mathematics,Success,66,Enrolled
+1319,BiPC,38,65,79,69,58,55,60.67,B.Sc Chemistry,Success,68,Enrolled
+1320,MPC,62,51,50,40,55,77,55.83,BCA,Failure,64,Enrolled
+1321,MPC,46,50,64,37,85,88,61.67,BCA,Failure,73,Enrolled
+1322,MPC,63,71,66,37,99,96,72.0,B.Sc Computer Science,Failure,72,Not Enrolled
+1323,General,86,83,60,50,74,58,68.5,B.Sc Mathematics,Success,60,Enrolled
+1324,MPC,55,72,59,44,76,80,64.33,BCA,Failure,89,Enrolled
+1325,General,90,81,88,52,89,79,79.83,B.Sc Computer Science,Success,67,Enrolled
+1326,General,71,89,74,68,71,71,74.0,B.Sc Physics,Success,70,Not Enrolled
+1327,BiPC,54,64,63,98,55,94,71.33,B.Sc Biotechnology,Success,84,Enrolled
+1328,General,70,68,90,76,81,65,75.0,B.Sc Computer Science,Success,77,Enrolled
+1329,BiPC,53,81,62,83,47,84,68.33,B.Sc Biotechnology,Success,77,Enrolled
+1330,MPC,91,74,87,49,63,68,72.0,B.Sc Mathematics,Failure,78,Enrolled
+1331,General,76,81,58,59,90,65,71.5,B.Sc Computer Science,Success,66,Enrolled
+1332,MPC,69,49,70,50,88,87,68.83,B.Sc Computer Science,Success,53,Enrolled
+1333,General,76,84,52,84,73,84,75.5,B.Sc Mathematics,Success,77,Not Enrolled
+1334,MPC,60,87,84,40,72,91,72.33,B.Sc Physics,Failure,73,Enrolled
+1335,BiPC,35,72,76,85,41,56,60.83,B.Sc Chemistry,Success,74,Enrolled
+1336,BiPC,46,59,91,97,63,75,71.83,B.Sc Chemistry,Success,77,Enrolled
+1337,BiPC,38,46,77,69,65,68,60.5,B.Sc Chemistry,Failure,56,Not Enrolled
+1338,MPC,91,54,64,45,69,79,67.0,BCA,Failure,76,Enrolled
+1339,MPC,51,73,88,49,94,70,70.83,BCA,Success,85,Enrolled
+1340,BiPC,56,86,76,61,41,60,63.33,B.Sc Chemistry,Failure,63,Not Enrolled
+1341,BiPC,48,66,65,95,70,79,70.5,B.Sc Biotechnology,Success,67,Enrolled
+1342,MPC,85,87,69,35,75,97,74.67,B.Sc Computer Science,Success,72,Enrolled
+1343,BiPC,41,90,55,84,48,67,64.17,B.Sc Biotechnology,Failure,69,Not Enrolled
+1344,MPC,51,96,76,46,61,70,66.67,BCA,Success,74,Enrolled
+1345,BiPC,54,85,88,91,55,74,74.5,B.Sc Chemistry,Success,77,Enrolled
+1346,MPC,99,74,81,61,61,93,78.17,B.Sc Mathematics,Failure,81,Enrolled
+1347,BiPC,38,53,98,65,55,65,62.33,B.Sc Chemistry,Success,52,Enrolled
+1348,BiPC,53,71,79,92,43,74,68.67,B.Sc Chemistry,Success,61,Enrolled
+1349,BiPC,44,55,90,71,66,58,64.0,B.Sc Chemistry,Success,62,Not Enrolled
+1350,BiPC,41,76,55,82,43,74,61.83,B.Sc Biotechnology,Failure,62,Enrolled
+1351,BiPC,50,90,81,91,63,60,72.5,B.Sc Chemistry,Success,81,Enrolled
+1352,BiPC,52,62,57,78,49,68,61.0,B.Sc Biotechnology,Success,76,Enrolled
+1353,BiPC,53,77,90,91,42,57,68.33,B.Sc Chemistry,Success,81,Enrolled
+1354,General,84,52,78,53,84,77,71.33,B.Sc Computer Science,Success,64,Not Enrolled
+1355,BiPC,46,73,57,79,51,55,60.17,B.Sc Biotechnology,Failure,61,Not Enrolled
+1356,BiPC,62,92,68,75,57,95,74.83,B.Sc Physics,Success,73,Enrolled
+1357,BiPC,52,48,68,73,57,67,60.83,B.Sc Biotechnology,Failure,62,Enrolled
+1358,General,68,68,86,72,67,93,75.67,B.Sc Chemistry,Failure,80,Enrolled
+1359,BiPC,57,62,58,86,43,58,60.67,B.Sc Biotechnology,Success,66,Not Enrolled
+1360,General,75,81,59,80,86,67,74.67,B.Sc Computer Science,Success,62,Enrolled
+1361,MPC,95,94,47,51,75,97,76.5,B.Sc Computer Science,Success,77,Not Enrolled
+1362,MPC,76,65,79,62,50,96,71.33,B.Sc Mathematics,Success,84,Not Enrolled
+1363,BiPC,41,79,59,82,60,77,66.33,B.Sc Biotechnology,Failure,69,Enrolled
+1364,MPC,63,66,77,39,86,86,69.5,B.Sc Computer Science,Failure,67,Not Enrolled
+1365,General,53,52,56,69,90,51,61.83,BCA,Success,78,Not Enrolled
+1366,MPC,45,72,54,64,94,58,64.5,BCA,Failure,72,Enrolled
+1367,General,67,55,73,45,66,73,63.17,BCA,Failure,76,Enrolled
+1368,MPC,85,64,88,59,94,64,75.67,B.Sc Computer Science,Success,72,Enrolled
+1369,MPC,58,75,46,53,58,64,59.0,BCA,Failure,70,Enrolled
+1370,MPC,66,97,49,57,77,58,67.33,B.Sc Computer Science,Success,52,Enrolled
+1371,MPC,96,51,48,46,70,69,63.33,BCA,Success,75,Not Enrolled
+1372,BiPC,37,88,96,68,44,83,69.33,B.Sc Chemistry,Failure,79,Enrolled
+1373,MPC,67,91,55,58,90,59,70.0,B.Sc Computer Science,Failure,77,Enrolled
+1374,MPC,58,50,48,59,58,57,55.0,BCA,Failure,73,Enrolled
+1375,General,70,58,65,81,67,55,66.0,B.Sc Biotechnology,Success,85,Enrolled
+1376,BiPC,41,87,56,78,54,83,66.5,B.Sc Biotechnology,Failure,62,Enrolled
+1377,MPC,86,48,92,65,100,65,76.0,B.Sc Computer Science,Success,79,Enrolled
+1378,BiPC,46,78,59,98,35,70,64.33,B.Sc Biotechnology,Success,69,Not Enrolled
+1379,BiPC,59,88,89,83,46,80,74.17,B.Sc Chemistry,Failure,91,Enrolled
+1380,MPC,49,45,58,36,63,53,50.67,BCA,Failure,49,Enrolled
+1381,MPC,90,77,91,48,76,94,79.33,B.Sc Computer Science,Success,68,Enrolled
+1382,BiPC,37,50,72,69,54,82,60.67,B.Sc Chemistry,Failure,59,Not Enrolled
+1383,MPC,65,70,79,59,90,91,75.67,B.Sc Computer Science,Failure,49,Enrolled
+1384,BiPC,64,60,58,75,40,77,62.33,B.Sc Biotechnology,Success,59,Not Enrolled
+1385,MPC,87,92,84,40,97,57,76.17,B.Sc Computer Science,Success,65,Enrolled
+1386,MPC,76,67,75,60,83,96,76.17,B.Sc Computer Science,Success,73,Enrolled
+1387,BiPC,60,46,62,77,56,77,63.0,B.Sc Biotechnology,Success,69,Enrolled
+1388,BiPC,49,49,95,96,66,82,72.83,B.Sc Chemistry,Success,90,Enrolled
+1389,BiPC,63,61,65,83,41,86,66.5,B.Sc Biotechnology,Failure,78,Enrolled
+1390,BiPC,36,45,57,60,50,80,54.67,B.Sc Information Technology,Failure,50,Not Enrolled
+1391,MPC,99,47,77,58,95,91,77.83,B.Sc Computer Science,Success,66,Enrolled
+1392,MPC,91,65,59,53,54,73,65.83,B.Sc Mathematics,Success,70,Enrolled
+1393,MPC,59,96,75,65,52,75,70.33,B.Sc Chemistry,Success,65,Enrolled
+1394,MPC,99,64,62,52,55,79,68.5,BCA,Success,90,Enrolled
+1395,BiPC,46,60,94,79,64,87,71.67,B.Sc Chemistry,Failure,86,Not Enrolled
+1396,BiPC,64,54,70,94,35,76,65.5,B.Sc Chemistry,Success,67,Enrolled
+1397,BiPC,62,45,76,60,59,97,66.5,B.Sc Chemistry,Failure,55,Enrolled
+1398,BiPC,39,76,81,75,38,95,67.33,B.Sc Chemistry,Success,83,Enrolled
+1399,MPC,99,78,68,63,94,73,79.17,B.Sc Computer Science,Success,75,Enrolled
+1400,BiPC,37,85,63,92,60,87,70.67,B.Sc Biotechnology,Failure,84,Enrolled
+1401,General,65,68,66,65,70,94,71.33,BCA,Failure,70,Enrolled
+1402,BiPC,59,57,59,74,43,87,63.17,B.Sc Biotechnology,Success,59,Enrolled
+1403,MPC,65,71,49,46,84,63,63.0,B.Sc Computer Science,Failure,54,Enrolled
+1404,General,55,60,69,42,88,63,62.83,BCA,Failure,74,Enrolled
+1405,MPC,60,67,67,36,82,93,67.5,B.Sc Computer Science,Success,56,Not Enrolled
+1406,MPC,70,73,77,52,97,65,72.33,B.Sc Computer Science,Success,73,Enrolled
+1407,BiPC,39,48,55,67,49,62,53.33,B.Sc Information Technology,Failure,43,Enrolled
+1408,BiPC,64,82,92,65,51,54,68.0,B.Sc Physics,Success,73,Enrolled
+1409,General,78,58,55,47,71,52,60.17,BCA,Failure,72,Enrolled
+1410,General,77,75,81,64,51,93,73.5,B.Sc Mathematics,Success,79,Enrolled
+1411,General,67,67,78,42,59,89,67.0,BCA,Failure,83,Enrolled
+1412,MPC,71,80,72,37,53,67,63.33,B.Sc Physics,Success,57,Enrolled
+1413,BiPC,60,85,70,93,69,51,71.33,B.Sc Physics,Failure,64,Not Enrolled
+1414,MPC,79,95,73,64,72,86,78.17,B.Sc Mathematics,Success,87,Enrolled
+1415,MPC,65,83,56,63,51,67,64.17,B.Sc Physics,Success,73,Not Enrolled
+1416,BiPC,42,55,69,97,41,92,66.0,B.Sc Biotechnology,Success,62,Enrolled
+1417,BiPC,46,81,69,63,59,61,63.17,BCA,Success,85,Enrolled
+1418,General,72,87,51,76,72,86,74.0,B.Sc Physics,Success,81,Not Enrolled
+1419,General,81,84,69,71,61,52,69.67,B.Sc Mathematics,Success,80,Enrolled
+1420,MPC,78,75,42,64,71,89,69.83,B.Sc Mathematics,Success,71,Enrolled
+1421,BiPC,53,46,58,80,44,95,62.67,B.Sc Biotechnology,Failure,82,Enrolled
+1422,General,73,54,73,65,92,87,74.0,B.Sc Computer Science,Success,83,Enrolled
+1423,MPC,55,91,69,55,100,81,75.17,BCA,Failure,84,Enrolled
+1424,General,89,72,64,77,92,61,75.83,B.Sc Computer Science,Success,80,Enrolled
+1425,MPC,56,91,42,65,94,86,72.33,BCA,Success,87,Not Enrolled
+1426,General,52,61,88,79,70,64,69.0,B.Sc Chemistry,Failure,85,Enrolled
+1427,BiPC,45,60,59,81,57,60,60.33,B.Sc Biotechnology,Failure,51,Not Enrolled
+1428,General,92,90,71,40,78,66,72.83,B.Sc Computer Science,Success,74,Enrolled
+1429,MPC,95,51,88,36,50,74,65.67,B.Sc Information Technology,Success,80,Enrolled
+1430,MPC,71,76,66,52,72,74,68.5,B.Sc Physics,Success,57,Enrolled
+1431,General,91,64,60,44,78,52,64.83,B.Sc Computer Science,Success,43,Enrolled
+1432,General,54,71,60,50,74,96,67.5,BCA,Success,60,Not Enrolled
+1433,General,71,88,89,85,80,51,77.33,B.Sc Computer Science,Success,71,Enrolled
+1434,BiPC,45,48,65,87,41,63,58.17,B.Sc Biotechnology,Failure,66,Enrolled
+1435,BiPC,44,87,71,94,53,65,69.0,B.Sc Chemistry,Success,86,Enrolled
+1436,BiPC,35,48,64,91,58,77,62.17,B.Sc Biotechnology,Success,65,Not Enrolled
+1437,BiPC,41,51,67,90,36,60,57.5,B.Sc Biotechnology,Failure,74,Not Enrolled
+1438,BiPC,50,70,74,67,65,92,69.67,B.Sc Chemistry,Success,63,Not Enrolled
+1439,MPC,68,69,65,49,61,52,60.67,BCA,Success,54,Enrolled
+1440,MPC,62,81,45,59,59,94,66.67,B.Sc Physics,Failure,72,Enrolled
+1441,MPC,79,71,90,42,87,85,75.67,B.Sc Computer Science,Success,75,Enrolled
+1442,BiPC,50,75,98,94,50,69,72.67,B.Sc Chemistry,Success,79,Not Enrolled
+1443,BiPC,38,78,91,92,44,98,73.5,B.Sc Chemistry,Success,61,Not Enrolled
+1444,MPC,58,96,54,36,58,77,63.17,BCA,Success,74,Enrolled
+1445,MPC,97,85,51,43,88,70,72.33,B.Sc Computer Science,Failure,53,Not Enrolled
+1446,MPC,69,80,67,45,85,67,68.83,B.Sc Computer Science,Success,69,Not Enrolled
+1447,MPC,89,84,79,60,83,76,78.5,B.Sc Computer Science,Success,78,Enrolled
+1448,BiPC,60,51,61,97,41,68,63.0,B.Sc Biotechnology,Failure,55,Not Enrolled
+1449,General,66,74,81,78,86,80,77.5,B.Sc Computer Science,Success,69,Enrolled
+1450,MPC,83,88,86,36,75,75,73.83,B.Sc Computer Science,Failure,58,Enrolled
+1451,MPC,92,75,59,35,73,71,67.5,B.Sc Mathematics,Failure,67,Enrolled
+1452,MPC,76,89,85,62,56,64,72.0,B.Sc Mathematics,Success,80,Not Enrolled
+1453,MPC,97,65,59,48,96,88,75.5,B.Sc Computer Science,Failure,61,Enrolled
+1454,MPC,97,71,89,59,81,83,80.0,B.Sc Computer Science,Failure,80,Not Enrolled
+1455,BiPC,47,64,59,70,67,58,60.83,B.Sc Biotechnology,Failure,57,Enrolled
+1456,BiPC,42,57,67,71,38,52,54.5,B.Sc Biotechnology,Failure,44,Not Enrolled
+1457,BiPC,47,74,78,77,67,90,72.17,B.Sc Chemistry,Failure,78,Enrolled
+1458,MPC,76,83,70,65,61,80,72.5,B.Sc Mathematics,Success,64,Enrolled
+1459,MPC,61,92,95,37,94,68,74.5,B.Sc Computer Science,Success,65,Enrolled
+1460,General,63,64,64,57,63,91,67.0,BCA,Success,68,Enrolled
+1461,BiPC,54,53,85,60,46,50,58.0,B.Sc Chemistry,Success,79,Enrolled
+1462,General,91,67,77,62,74,79,75.0,B.Sc Mathematics,Success,77,Enrolled
+1463,BiPC,35,82,80,99,41,82,69.83,B.Sc Chemistry,Failure,70,Not Enrolled
+1464,General,85,88,88,59,68,93,80.17,B.Sc Mathematics,Success,83,Enrolled
+1465,General,90,70,67,81,66,95,78.17,B.Sc Mathematics,Failure,79,Enrolled
+1466,MPC,78,93,57,60,53,88,71.5,B.Sc Mathematics,Success,70,Enrolled
+1467,MPC,46,86,73,43,68,76,65.33,BCA,Success,81,Enrolled
+1468,BiPC,56,66,67,96,49,84,69.67,B.Sc Biotechnology,Failure,80,Enrolled
+1469,General,72,82,69,82,60,85,75.0,B.Sc Physics,Success,77,Enrolled
+1470,MPC,61,91,93,59,85,61,75.0,B.Sc Computer Science,Failure,65,Not Enrolled
+1471,BiPC,48,59,77,74,54,71,63.83,B.Sc Chemistry,Success,66,Enrolled
+1472,BiPC,50,48,85,67,39,62,58.5,B.Sc Chemistry,Failure,42,Not Enrolled
+1473,MPC,64,71,45,39,59,62,56.67,B.Sc Physics,Failure,43,Not Enrolled
+1474,General,79,59,70,45,61,81,65.83,BCA,Success,86,Not Enrolled
+1475,MPC,48,45,70,41,67,98,61.5,BCA,Failure,84,Enrolled
+1476,MPC,95,93,91,39,55,89,77.0,B.Sc Mathematics,Success,76,Enrolled
+1477,MPC,75,69,42,52,52,62,58.67,B.Sc Mathematics,Failure,61,Not Enrolled
+1478,General,83,62,51,80,50,96,70.33,B.Sc Biotechnology,Success,77,Enrolled
+1479,MPC,53,51,66,53,82,69,62.33,BCA,Success,91,Enrolled
+1480,MPC,63,74,88,54,83,83,74.17,B.Sc Computer Science,Success,79,Not Enrolled
+1481,General,71,81,72,50,62,75,68.5,B.Sc Physics,Success,74,Enrolled
+1482,General,63,51,87,50,82,57,65.0,B.Sc Computer Science,Success,46,Not Enrolled
+1483,MPC,85,61,91,54,84,53,71.33,B.Sc Computer Science,Failure,48,Enrolled
+1484,MPC,98,46,45,38,94,76,66.17,B.Sc Computer Science,Success,61,Enrolled
+1485,MPC,89,54,55,56,94,90,73.0,B.Sc Computer Science,Success,60,Enrolled
+1486,MPC,78,62,81,57,88,58,70.67,B.Sc Computer Science,Success,50,Not Enrolled
+1487,BiPC,60,63,62,99,42,56,63.67,B.Sc Biotechnology,Failure,60,Not Enrolled
+1488,BiPC,44,67,67,93,61,60,65.33,B.Sc Biotechnology,Success,57,Enrolled
+1489,MPC,75,66,57,35,50,92,62.5,B.Sc Mathematics,Success,77,Enrolled
+1490,BiPC,37,50,64,91,67,96,67.5,B.Sc Biotechnology,Failure,79,Not Enrolled
+1491,BiPC,36,61,73,89,64,56,63.17,B.Sc Chemistry,Failure,68,Not Enrolled
+1492,General,73,70,77,46,57,98,70.17,B.Sc Physics,Failure,86,Enrolled
+1493,MPC,86,55,63,63,72,78,69.5,BCA,Failure,81,Enrolled
+1494,BiPC,47,56,76,83,42,75,63.17,B.Sc Chemistry,Failure,59,Enrolled
+1495,MPC,99,75,93,55,76,60,76.33,B.Sc Computer Science,Success,84,Enrolled
+1496,MPC,99,55,48,64,76,87,71.5,B.Sc Computer Science,Success,71,Enrolled
+1497,MPC,84,69,91,54,72,51,70.17,B.Sc Mathematics,Failure,60,Not Enrolled
+1498,BiPC,63,76,85,68,42,76,68.33,B.Sc Physics,Success,73,Enrolled
+1499,BiPC,65,78,98,60,49,92,73.67,B.Sc Physics,Failure,73,Enrolled
+1500,BiPC,50,72,61,99,50,72,67.33,B.Sc Biotechnology,Failure,57,Not Enrolled
+1501,MPC,97,80,81,35,53,91,72.83,B.Sc Mathematics,Failure,81,Enrolled
+1502,BiPC,45,49,65,91,66,65,63.5,B.Sc Biotechnology,Success,82,Enrolled
+1503,BiPC,61,69,96,95,60,65,74.33,B.Sc Chemistry,Success,69,Enrolled
+1504,BiPC,38,73,86,65,55,81,66.33,B.Sc Chemistry,Failure,77,Enrolled
+1505,MPC,47,80,77,61,50,55,61.67,B.Sc Chemistry,Failure,60,Not Enrolled
+1506,BiPC,65,58,90,92,64,71,73.33,B.Sc Chemistry,Success,76,Enrolled
+1507,MPC,74,66,77,54,99,88,76.33,B.Sc Computer Science,Success,67,Enrolled
+1508,BiPC,35,87,61,67,49,71,61.67,B.Sc Information Technology,Success,57,Not Enrolled
+1509,BiPC,36,68,88,95,41,60,64.67,B.Sc Chemistry,Failure,71,Not Enrolled
+1510,BiPC,41,61,61,86,47,57,58.83,B.Sc Biotechnology,Failure,50,Enrolled
+1511,BiPC,36,51,76,72,61,90,64.33,B.Sc Chemistry,Failure,72,Enrolled
+1512,BiPC,39,87,84,88,67,81,74.33,B.Sc Chemistry,Success,80,Enrolled
+1513,BiPC,59,75,92,87,67,61,73.5,B.Sc Chemistry,Failure,78,Enrolled
+1514,General,56,74,88,60,88,82,74.67,B.Sc Chemistry,Failure,74,Enrolled
+1515,BiPC,44,70,72,75,56,78,65.83,B.Sc Chemistry,Failure,66,Enrolled
+1516,BiPC,62,89,74,92,70,70,76.17,B.Sc Physics,Failure,87,Not Enrolled
+1517,BiPC,56,84,68,72,53,72,67.5,B.Sc Biotechnology,Failure,76,Enrolled
+1518,BiPC,57,79,87,71,55,57,67.67,B.Sc Chemistry,Failure,65,Enrolled
+1519,BiPC,44,92,98,86,69,77,77.67,B.Sc Chemistry,Failure,84,Enrolled
+1520,MPC,54,48,84,41,53,67,57.83,B.Sc Information Technology,Failure,69,Enrolled
+1521,MPC,61,54,95,57,53,68,64.67,B.Sc Information Technology,Success,53,Not Enrolled
+1522,MPC,73,51,81,58,93,85,73.5,B.Sc Computer Science,Failure,74,Not Enrolled
+1523,BiPC,57,89,87,75,53,92,75.5,B.Sc Chemistry,Success,77,Enrolled
+1524,MPC,95,88,62,36,85,50,69.33,B.Sc Computer Science,Failure,69,Enrolled
+1525,General,78,64,90,63,91,98,80.67,B.Sc Computer Science,Success,71,Not Enrolled
+1526,MPC,91,57,60,40,78,93,69.83,B.Sc Computer Science,Success,44,Not Enrolled
+1527,BiPC,43,47,79,67,62,85,63.83,B.Sc Chemistry,Success,52,Enrolled
+1528,General,50,71,79,42,59,59,60.0,BCA,Failure,71,Enrolled
+1529,BiPC,60,64,97,99,66,86,78.67,B.Sc Chemistry,Success,86,Enrolled
+1530,BiPC,37,56,69,93,68,82,67.5,B.Sc Biotechnology,Success,62,Enrolled
+1531,MPC,67,59,55,45,92,71,64.83,B.Sc Computer Science,Success,64,Enrolled
+1532,BiPC,38,80,85,93,35,92,70.5,B.Sc Chemistry,Success,61,Enrolled
+1533,BiPC,47,47,70,99,55,57,62.5,B.Sc Chemistry,Success,67,Enrolled
+1534,MPC,78,97,91,51,73,82,78.67,B.Sc Mathematics,Success,70,Enrolled
+1535,General,62,70,82,46,55,60,62.5,B.Sc Physics,Failure,61,Not Enrolled
+1536,BiPC,62,87,68,64,48,93,70.33,B.Sc Physics,Success,77,Enrolled
+1537,BiPC,35,49,96,87,44,79,65.0,B.Sc Chemistry,Failure,62,Enrolled
+1538,MPC,56,95,58,37,85,86,69.5,BCA,Failure,78,Not Enrolled
+1539,MPC,73,85,67,45,77,51,66.33,B.Sc Computer Science,Success,69,Enrolled
+1540,MPC,91,84,46,58,98,87,77.33,B.Sc Computer Science,Success,68,Not Enrolled
+1541,MPC,77,51,60,56,100,69,68.83,B.Sc Computer Science,Failure,71,Enrolled
+1542,General,74,75,51,50,80,84,69.0,B.Sc Computer Science,Success,50,Not Enrolled
+1543,BiPC,44,85,73,94,44,93,72.17,B.Sc Chemistry,Failure,82,Not Enrolled
+1544,General,91,73,50,75,85,59,72.17,B.Sc Computer Science,Success,79,Enrolled
+1545,BiPC,41,50,90,94,54,97,71.0,B.Sc Chemistry,Failure,53,Not Enrolled
+1546,MPC,86,77,51,40,60,64,63.0,B.Sc Mathematics,Failure,53,Enrolled
+1547,MPC,87,96,78,62,53,98,79.0,B.Sc Mathematics,Failure,84,Not Enrolled
+1548,BiPC,43,63,59,95,39,56,59.17,B.Sc Biotechnology,Success,58,Not Enrolled
+1549,General,72,58,65,58,56,89,66.33,BCA,Success,80,Enrolled
+1550,BiPC,57,87,94,81,54,87,76.67,B.Sc Chemistry,Success,79,Enrolled
+1551,General,77,60,50,55,70,64,62.67,BCA,Failure,75,Enrolled
+1552,MPC,68,53,85,45,96,80,71.17,B.Sc Computer Science,Success,64,Enrolled
+1553,MPC,80,51,53,54,91,55,64.0,B.Sc Computer Science,Failure,68,Not Enrolled
+1554,MPC,79,57,58,63,96,90,73.83,B.Sc Computer Science,Success,71,Enrolled
+1555,MPC,77,85,43,53,87,75,70.0,B.Sc Computer Science,Failure,67,Enrolled
+1556,MPC,61,79,76,55,80,59,68.33,B.Sc Computer Science,Success,57,Enrolled
+1557,BiPC,51,74,63,78,67,55,64.67,B.Sc Biotechnology,Success,63,Enrolled
+1558,BiPC,39,55,98,99,67,78,72.67,B.Sc Chemistry,Success,76,Enrolled
+1559,BiPC,42,67,85,69,37,98,66.33,B.Sc Chemistry,Failure,76,Enrolled
+1560,MPC,47,87,55,64,83,73,68.17,BCA,Success,76,Not Enrolled
+1561,General,52,70,56,80,83,67,68.0,B.Sc Biotechnology,Failure,74,Enrolled
+1562,BiPC,46,86,79,71,59,87,71.33,B.Sc Chemistry,Failure,90,Enrolled
+1563,BiPC,46,78,69,84,60,72,68.17,B.Sc Biotechnology,Success,79,Enrolled
+1564,BiPC,42,73,63,92,45,54,61.5,B.Sc Biotechnology,Failure,60,Enrolled
+1565,MPC,55,68,80,61,95,57,69.33,B.Sc Chemistry,Failure,84,Enrolled
+1566,MPC,52,75,85,50,80,63,67.5,BCA,Failure,76,Enrolled
+1567,MPC,60,47,50,53,86,60,59.33,B.Sc Computer Science,Success,42,Not Enrolled
+1568,General,59,53,60,51,66,83,62.0,BCA,Failure,63,Enrolled
+1569,BiPC,41,63,97,61,40,78,63.33,B.Sc Chemistry,Failure,48,Enrolled
+1570,BiPC,60,83,81,74,44,87,71.5,B.Sc Physics,Failure,75,Enrolled
+1571,BiPC,64,91,65,76,56,79,71.83,B.Sc Physics,Failure,78,Enrolled
+1572,MPC,53,51,43,51,62,82,57.0,BCA,Failure,81,Not Enrolled
+1573,BiPC,63,84,85,71,37,84,70.67,B.Sc Physics,Success,80,Enrolled
+1574,BiPC,63,79,93,68,35,93,71.83,B.Sc Physics,Failure,77,Enrolled
+1575,MPC,47,89,75,42,77,80,68.33,BCA,Failure,85,Enrolled
+1576,BiPC,43,72,61,96,43,80,65.83,B.Sc Biotechnology,Failure,45,Not Enrolled
+1577,MPC,83,79,68,41,66,50,64.5,B.Sc Mathematics,Failure,66,Not Enrolled
+1578,BiPC,55,45,88,67,59,63,62.83,B.Sc Chemistry,Failure,75,Enrolled
+1579,MPC,54,72,83,43,87,66,67.5,BCA,Failure,66,Enrolled
+1580,MPC,62,88,67,41,98,76,72.0,B.Sc Computer Science,Success,77,Enrolled
+1581,MPC,80,80,72,44,66,86,71.33,B.Sc Mathematics,Success,75,Enrolled
+1582,BiPC,38,73,69,67,45,63,59.17,B.Sc Information Technology,Failure,58,Not Enrolled
+1583,General,89,53,60,80,74,50,67.67,B.Sc Biotechnology,Failure,77,Not Enrolled
+1584,BiPC,43,50,82,98,39,64,62.67,B.Sc Chemistry,Success,85,Enrolled
+1585,BiPC,44,86,94,85,68,95,78.67,B.Sc Chemistry,Failure,85,Enrolled
+1586,BiPC,35,76,95,71,63,62,67.0,B.Sc Chemistry,Failure,75,Not Enrolled
+1587,BiPC,51,83,57,72,67,94,70.67,B.Sc Biotechnology,Success,71,Enrolled
+1588,MPC,60,86,42,37,60,67,58.67,B.Sc Physics,Failure,53,Enrolled
+1589,MPC,82,57,75,58,50,95,69.5,B.Sc Information Technology,Success,82,Enrolled
+1590,MPC,98,80,79,46,72,67,73.67,B.Sc Mathematics,Success,67,Not Enrolled
+1591,BiPC,40,45,91,85,51,76,64.67,B.Sc Chemistry,Failure,71,Enrolled
+1592,BiPC,63,77,62,81,51,84,69.67,B.Sc Physics,Failure,72,Enrolled
+1593,BiPC,59,75,91,84,50,71,71.67,B.Sc Chemistry,Failure,81,Enrolled
+1594,BiPC,43,75,56,97,42,54,61.17,B.Sc Biotechnology,Success,66,Not Enrolled
+1595,MPC,89,59,93,48,70,72,71.83,BCA,Success,88,Enrolled
+1596,General,65,68,55,83,75,97,73.83,B.Sc Computer Science,Failure,64,Enrolled
+1597,General,80,70,72,76,63,67,71.33,B.Sc Mathematics,Success,70,Not Enrolled
+1598,General,62,81,62,55,65,66,65.17,B.Sc Physics,Success,61,Enrolled
+1599,MPC,84,67,51,38,99,57,66.0,B.Sc Computer Science,Failure,53,Not Enrolled
+1600,BiPC,62,79,55,99,37,80,68.67,B.Sc Physics,Success,78,Enrolled
+1601,General,86,67,81,72,61,67,72.33,B.Sc Mathematics,Success,79,Enrolled
+1602,MPC,78,96,69,65,80,84,78.67,B.Sc Computer Science,Success,66,Enrolled
+1603,General,61,79,57,69,83,70,69.83,B.Sc Computer Science,Failure,72,Enrolled
+1604,MPC,82,51,62,54,73,66,64.67,BCA,Success,85,Enrolled
+1605,MPC,84,66,65,50,61,77,67.17,B.Sc Mathematics,Success,71,Enrolled
+1606,MPC,99,70,59,40,78,86,72.0,B.Sc Computer Science,Success,82,Enrolled
+1607,MPC,51,91,59,52,65,77,65.83,BCA,Failure,71,Enrolled
+1608,General,59,80,50,66,61,81,66.17,BCA,Success,67,Not Enrolled
+1609,BiPC,43,76,75,94,54,85,71.17,B.Sc Chemistry,Failure,61,Enrolled
+1610,MPC,55,48,55,50,66,90,60.67,BCA,Success,83,Enrolled
+1611,MPC,68,80,77,46,66,51,64.67,B.Sc Physics,Success,76,Enrolled
+1612,BiPC,40,81,67,98,69,68,70.5,B.Sc Biotechnology,Success,74,Enrolled
+1613,BiPC,49,69,60,88,53,90,68.17,B.Sc Biotechnology,Failure,74,Not Enrolled
+1614,BiPC,62,85,81,81,60,54,70.5,B.Sc Physics,Success,67,Enrolled
+1615,MPC,86,63,87,54,67,91,74.67,BCA,Success,94,Enrolled
+1616,BiPC,48,78,92,83,63,60,70.67,B.Sc Chemistry,Success,78,Enrolled
+1617,BiPC,47,58,60,76,45,56,57.0,B.Sc Biotechnology,Success,58,Not Enrolled
+1618,BiPC,59,70,56,63,68,55,61.83,BCA,Success,79,Enrolled
+1619,MPC,69,64,56,58,65,68,63.33,BCA,Failure,78,Enrolled
+1620,BiPC,62,47,56,70,57,70,60.33,B.Sc Biotechnology,Failure,64,Enrolled
+1621,General,67,85,78,84,58,84,76.0,B.Sc Physics,Success,76,Enrolled
+1622,BiPC,44,78,82,96,69,72,73.5,B.Sc Chemistry,Success,83,Enrolled
+1623,MPC,64,68,68,39,66,69,62.33,BCA,Success,86,Enrolled
+1624,BiPC,52,63,77,68,65,50,62.5,B.Sc Chemistry,Failure,79,Enrolled
+1625,BiPC,54,72,55,79,53,64,62.83,B.Sc Biotechnology,Failure,79,Enrolled
+1626,MPC,80,72,67,40,65,95,69.83,B.Sc Mathematics,Failure,65,Enrolled
+1627,MPC,61,50,69,42,90,83,65.83,B.Sc Computer Science,Failure,47,Not Enrolled
+1628,General,67,68,84,66,67,62,69.0,B.Sc Chemistry,Failure,74,Enrolled
+1629,MPC,85,74,81,43,78,94,75.83,B.Sc Computer Science,Success,72,Enrolled
+1630,MPC,48,79,43,38,61,68,56.17,BCA,Success,76,Enrolled
+1631,BiPC,50,54,60,74,35,63,56.0,B.Sc Biotechnology,Failure,42,Enrolled
+1632,BiPC,45,89,84,83,37,55,65.5,B.Sc Chemistry,Failure,83,Not Enrolled
+1633,MPC,94,70,46,50,84,61,67.5,B.Sc Computer Science,Success,59,Not Enrolled
+1634,General,50,57,65,68,74,65,63.17,BCA,Failure,71,Enrolled
+1635,BiPC,50,87,88,66,48,74,68.83,B.Sc Chemistry,Failure,66,Enrolled
+1636,MPC,85,91,44,64,97,85,77.67,B.Sc Computer Science,Success,57,Enrolled
+1637,BiPC,38,48,78,72,48,65,58.17,B.Sc Chemistry,Failure,70,Enrolled
+1638,MPC,62,82,49,60,75,65,65.5,B.Sc Computer Science,Success,58,Enrolled
+1639,BiPC,59,54,93,90,58,55,68.17,B.Sc Chemistry,Success,62,Enrolled
+1640,BiPC,46,48,95,81,38,91,66.5,B.Sc Chemistry,Success,60,Enrolled
+1641,MPC,76,59,62,60,85,91,72.17,B.Sc Computer Science,Failure,64,Not Enrolled
+1642,MPC,57,46,86,46,74,96,67.5,BCA,Success,89,Not Enrolled
+1643,BiPC,57,63,90,88,69,81,74.67,B.Sc Chemistry,Success,79,Enrolled
+1644,MPC,91,74,59,64,88,85,76.83,B.Sc Computer Science,Success,58,Enrolled
+1645,MPC,97,61,76,49,73,50,67.67,BCA,Failure,77,Enrolled
+1646,BiPC,45,68,94,61,50,96,69.0,B.Sc Chemistry,Success,73,Not Enrolled
+1647,General,62,83,81,49,85,89,74.83,B.Sc Computer Science,Success,42,Enrolled
+1648,MPC,51,78,84,36,54,58,60.17,B.Sc Information Technology,Success,64,Enrolled
+1649,MPC,57,51,44,55,86,74,61.17,BCA,Failure,70,Enrolled
+1650,BiPC,54,68,58,76,49,95,66.67,B.Sc Biotechnology,Success,76,Not Enrolled
+1651,MPC,76,98,47,60,79,90,75.0,B.Sc Computer Science,Success,84,Enrolled
+1652,General,76,73,53,57,89,83,71.83,B.Sc Computer Science,Success,77,Enrolled
+1653,MPC,58,78,48,58,56,64,60.33,BCA,Failure,68,Enrolled
+1654,BiPC,52,85,91,75,46,97,74.33,B.Sc Chemistry,Success,72,Not Enrolled
+1655,BiPC,57,88,77,96,64,92,79.0,B.Sc Chemistry,Success,94,Enrolled
+1656,BiPC,56,77,80,95,56,60,70.67,B.Sc Chemistry,Success,78,Enrolled
+1657,General,70,85,70,66,73,98,77.0,B.Sc Physics,Success,83,Enrolled
+1658,MPC,60,81,76,47,63,85,68.67,B.Sc Physics,Failure,75,Enrolled
+1659,General,78,75,50,58,52,88,66.83,B.Sc Mathematics,Success,68,Enrolled
+1660,General,50,69,64,60,63,51,59.5,BCA,Failure,69,Not Enrolled
+1661,General,85,82,85,76,86,59,78.83,B.Sc Computer Science,Success,70,Enrolled
+1662,MPC,61,68,79,42,65,66,63.5,BCA,Failure,70,Enrolled
+1663,MPC,58,91,46,45,96,80,69.33,BCA,Success,80,Not Enrolled
+1664,BiPC,36,83,61,96,54,96,71.0,B.Sc Biotechnology,Failure,71,Enrolled
+1665,BiPC,64,72,77,81,61,57,68.67,B.Sc Physics,Failure,68,Enrolled
+1666,BiPC,36,85,55,98,59,69,67.0,B.Sc Biotechnology,Failure,72,Enrolled
+1667,BiPC,39,89,87,80,49,53,66.17,B.Sc Chemistry,Failure,70,Not Enrolled
+1668,General,88,86,82,54,55,77,73.67,B.Sc Mathematics,Success,85,Enrolled
+1669,MPC,50,75,78,36,97,85,70.17,BCA,Success,57,Enrolled
+1670,BiPC,41,75,63,68,70,81,66.33,BCA,Success,85,Enrolled
+1671,BiPC,43,60,70,93,39,77,63.67,B.Sc Chemistry,Success,79,Not Enrolled
+1672,MPC,87,71,69,46,73,62,68.0,B.Sc Mathematics,Success,46,Not Enrolled
+1673,MPC,64,55,64,61,89,78,68.5,B.Sc Computer Science,Failure,58,Enrolled
+1674,General,64,62,73,45,59,57,60.0,BCA,Failure,67,Enrolled
+1675,BiPC,57,45,73,69,56,57,59.5,B.Sc Chemistry,Success,48,Enrolled
+1676,MPC,92,79,55,52,63,83,70.67,B.Sc Mathematics,Failure,64,Enrolled
+1677,BiPC,53,46,97,69,59,92,69.33,B.Sc Chemistry,Success,65,Enrolled
+1678,MPC,57,95,86,43,89,53,70.5,BCA,Success,91,Not Enrolled
+1679,MPC,87,62,84,46,92,56,71.17,B.Sc Computer Science,Success,74,Not Enrolled
+1680,BiPC,63,77,79,74,41,70,67.33,B.Sc Physics,Success,83,Enrolled
+1681,MPC,57,77,71,64,85,95,74.83,B.Sc Chemistry,Success,85,Enrolled
+1682,BiPC,35,70,86,81,45,72,64.83,B.Sc Chemistry,Failure,59,Enrolled
+1683,MPC,77,62,93,55,53,66,67.67,B.Sc Information Technology,Failure,69,Not Enrolled
+1684,General,51,85,67,49,64,71,64.5,BCA,Failure,80,Enrolled
+1685,MPC,69,78,85,62,89,90,78.83,B.Sc Computer Science,Success,64,Enrolled
+1686,BiPC,49,83,74,87,56,84,72.17,B.Sc Chemistry,Success,83,Enrolled
+1687,BiPC,64,64,63,72,68,58,64.83,B.Sc Biotechnology,Success,65,Not Enrolled
+1688,BiPC,52,65,65,96,39,84,66.83,B.Sc Biotechnology,Failure,67,Enrolled
+1689,MPC,54,91,43,45,98,76,67.83,BCA,Failure,84,Enrolled
+1690,BiPC,39,57,64,77,41,61,56.5,B.Sc Biotechnology,Success,61,Not Enrolled
+1691,BiPC,54,84,91,98,49,64,73.33,B.Sc Chemistry,Success,77,Enrolled
+1692,MPC,94,75,50,62,82,88,75.17,B.Sc Computer Science,Success,80,Enrolled
+1693,MPC,69,76,72,40,58,62,62.83,B.Sc Physics,Success,57,Enrolled
+1694,General,67,76,64,52,92,98,74.83,B.Sc Computer Science,Success,76,Enrolled
+1695,General,78,89,81,69,70,65,75.33,B.Sc Mathematics,Success,81,Enrolled
+1696,BiPC,51,70,75,84,69,91,73.33,B.Sc Chemistry,Failure,77,Not Enrolled
+1697,BiPC,51,47,84,88,50,84,67.33,B.Sc Chemistry,Success,76,Enrolled
+1698,BiPC,44,48,95,93,47,78,67.5,B.Sc Chemistry,Success,61,Enrolled
+1699,General,79,60,77,79,68,53,69.33,B.Sc Chemistry,Failure,82,Not Enrolled
+1700,BiPC,38,91,60,88,67,61,67.5,B.Sc Biotechnology,Failure,69,Not Enrolled
+1701,BiPC,49,71,80,68,55,51,62.33,B.Sc Chemistry,Success,62,Enrolled
+1702,BiPC,45,50,84,72,51,94,66.0,B.Sc Chemistry,Failure,80,Enrolled
+1703,MPC,91,52,47,57,57,78,63.67,BCA,Failure,69,Enrolled
+1704,BiPC,52,55,94,92,59,74,71.0,B.Sc Chemistry,Success,65,Enrolled
+1705,MPC,87,54,52,40,59,95,64.5,BCA,Success,61,Enrolled
+1706,BiPC,38,85,73,88,46,58,64.67,B.Sc Chemistry,Failure,76,Enrolled
+1707,BiPC,52,76,84,60,66,50,64.67,B.Sc Chemistry,Failure,57,Enrolled
+1708,MPC,87,75,71,49,76,55,68.83,B.Sc Computer Science,Failure,78,Enrolled
+1709,General,67,89,90,53,85,53,72.83,B.Sc Computer Science,Success,45,Enrolled
+1710,MPC,54,47,84,61,86,88,70.0,B.Sc Chemistry,Success,87,Not Enrolled
+1711,MPC,71,56,52,44,93,89,67.5,B.Sc Computer Science,Failure,63,Not Enrolled
+1712,BiPC,64,74,66,95,58,52,68.17,B.Sc Physics,Success,74,Enrolled
+1713,MPC,69,97,46,48,98,85,73.83,B.Sc Computer Science,Success,64,Enrolled
+1714,MPC,62,66,75,51,76,63,65.5,B.Sc Computer Science,Failure,62,Enrolled
+1715,MPC,91,85,75,50,55,96,75.33,B.Sc Mathematics,Failure,76,Not Enrolled
+1716,General,68,77,88,56,70,83,73.67,B.Sc Physics,Success,87,Enrolled
+1717,General,89,86,81,80,83,81,83.33,B.Sc Computer Science,Success,81,Enrolled
+1718,BiPC,35,45,67,78,42,79,57.67,B.Sc Biotechnology,Failure,60,Enrolled
+1719,General,89,76,76,61,52,72,71.0,B.Sc Mathematics,Success,68,Enrolled
+1720,MPC,57,89,60,60,66,54,64.33,BCA,Success,75,Enrolled
+1721,MPC,45,52,85,45,71,75,62.17,BCA,Failure,76,Enrolled
+1722,MPC,56,57,63,64,71,93,67.33,BCA,Success,63,Enrolled
+1723,MPC,53,75,51,49,90,84,67.0,BCA,Failure,67,Enrolled
+1724,General,53,83,69,83,86,70,74.0,B.Sc Biotechnology,Success,83,Enrolled
+1725,BiPC,43,49,77,81,44,51,57.5,B.Sc Chemistry,Failure,62,Enrolled
+1726,BiPC,40,83,91,70,59,88,71.83,B.Sc Chemistry,Success,77,Not Enrolled
+1727,MPC,99,65,87,43,52,76,70.33,B.Sc Mathematics,Success,71,Not Enrolled
+1728,MPC,98,64,55,44,83,61,67.5,B.Sc Computer Science,Success,64,Not Enrolled
+1729,BiPC,60,77,83,65,36,80,66.83,B.Sc Physics,Failure,68,Enrolled
+1730,MPC,75,91,75,59,69,70,73.17,B.Sc Mathematics,Success,67,Not Enrolled
+1731,General,83,58,63,69,52,74,66.5,B.Sc Information Technology,Failure,74,Enrolled
+1732,MPC,47,88,96,62,88,55,72.67,B.Sc Chemistry,Success,71,Not Enrolled
+1733,MPC,94,87,89,35,69,86,76.67,B.Sc Mathematics,Failure,81,Enrolled
+1734,MPC,57,57,60,52,67,70,60.5,BCA,Failure,54,Not Enrolled
+1735,MPC,55,62,49,65,50,89,61.67,B.Sc Information Technology,Failure,76,Enrolled
+1736,BiPC,65,62,75,95,44,95,72.67,B.Sc Chemistry,Failure,82,Enrolled
+1737,MPC,64,84,63,49,84,53,66.17,B.Sc Computer Science,Success,61,Enrolled
+1738,BiPC,48,48,79,66,40,75,59.33,B.Sc Chemistry,Success,73,Enrolled
+1739,BiPC,45,67,94,88,54,62,68.33,B.Sc Chemistry,Failure,86,Enrolled
+1740,BiPC,61,53,91,89,40,94,71.33,B.Sc Chemistry,Success,85,Enrolled
+1741,BiPC,39,59,85,89,49,89,68.33,B.Sc Chemistry,Success,56,Enrolled
+1742,MPC,87,66,92,49,70,81,74.17,B.Sc Mathematics,Success,63,Enrolled
+1743,MPC,74,55,60,46,99,88,70.33,B.Sc Computer Science,Failure,58,Enrolled
+1744,MPC,90,95,48,52,70,91,74.33,B.Sc Mathematics,Success,76,Enrolled
+1745,BiPC,52,60,81,97,50,60,66.67,B.Sc Chemistry,Failure,77,Enrolled
+1746,MPC,97,89,79,60,77,77,79.83,B.Sc Computer Science,Success,70,Enrolled
+1747,BiPC,58,87,97,71,39,95,74.5,B.Sc Chemistry,Success,82,Enrolled
+1748,BiPC,61,80,75,89,41,78,70.67,B.Sc Physics,Success,71,Not Enrolled
+1749,MPC,51,88,94,59,88,74,75.67,BCA,Success,82,Enrolled
+1750,MPC,58,97,50,63,87,98,75.5,BCA,Success,76,Enrolled
+1751,MPC,54,73,76,47,68,89,67.83,BCA,Failure,72,Enrolled
+1752,BiPC,64,81,74,80,54,77,71.67,B.Sc Physics,Failure,66,Not Enrolled
+1753,General,87,50,89,65,82,58,71.83,B.Sc Computer Science,Failure,56,Enrolled
+1754,General,53,50,85,47,72,68,62.5,BCA,Failure,82,Enrolled
+1755,BiPC,47,65,95,85,59,74,70.83,B.Sc Chemistry,Success,69,Enrolled
+1756,MPC,53,57,77,61,74,73,65.83,B.Sc Chemistry,Failure,89,Enrolled
+1757,General,92,58,58,44,50,91,65.5,B.Sc Information Technology,Success,75,Enrolled
+1758,BiPC,55,50,63,87,43,76,62.33,B.Sc Biotechnology,Failure,66,Not Enrolled
+1759,BiPC,51,56,94,87,64,77,71.5,B.Sc Chemistry,Success,71,Enrolled
+1760,MPC,56,72,80,53,50,81,65.33,B.Sc Information Technology,Failure,77,Enrolled
+1761,BiPC,36,81,89,86,58,52,67.0,B.Sc Chemistry,Failure,68,Not Enrolled
+1762,MPC,75,89,47,58,59,96,70.67,B.Sc Mathematics,Success,73,Not Enrolled
+1763,BiPC,51,78,84,77,40,89,69.83,B.Sc Chemistry,Success,91,Enrolled
+1764,BiPC,60,85,98,64,69,87,77.17,B.Sc Physics,Success,83,Enrolled
+1765,MPC,94,45,72,51,79,80,70.17,B.Sc Computer Science,Failure,75,Enrolled
+1766,MPC,96,63,60,36,60,94,68.17,BCA,Failure,74,Not Enrolled
+1767,BiPC,53,48,71,96,65,60,65.5,B.Sc Chemistry,Failure,71,Enrolled
+1768,MPC,92,84,43,50,68,55,65.33,B.Sc Mathematics,Success,80,Enrolled
+1769,BiPC,43,84,63,76,52,66,64.0,B.Sc Biotechnology,Success,60,Enrolled
+1770,MPC,82,92,51,49,92,73,73.17,B.Sc Computer Science,Failure,83,Enrolled
+1771,BiPC,45,78,66,91,37,55,62.0,B.Sc Biotechnology,Failure,71,Enrolled
+1772,General,81,76,74,82,65,78,76.0,B.Sc Mathematics,Failure,73,Enrolled
+1773,BiPC,59,86,58,82,51,57,65.5,B.Sc Biotechnology,Success,74,Enrolled
+1774,BiPC,56,59,89,90,59,95,74.67,B.Sc Chemistry,Success,87,Enrolled
+1775,BiPC,47,63,55,87,63,93,68.0,B.Sc Biotechnology,Success,77,Enrolled
+1776,General,56,84,90,67,72,89,76.33,B.Sc Chemistry,Failure,70,Not Enrolled
+1777,MPC,62,96,48,55,66,87,69.0,B.Sc Physics,Success,69,Not Enrolled
+1778,BiPC,56,78,67,97,56,94,74.67,B.Sc Biotechnology,Failure,77,Enrolled
+1779,MPC,45,98,46,48,50,56,57.17,B.Sc Information Technology,Failure,59,Not Enrolled
+1780,MPC,91,63,58,36,62,51,60.17,BCA,Failure,76,Enrolled
+1781,BiPC,57,85,93,73,42,57,67.83,B.Sc Chemistry,Success,75,Enrolled
+1782,MPC,93,86,78,63,61,57,73.0,B.Sc Mathematics,Failure,61,Enrolled
+1783,BiPC,59,74,95,64,52,77,70.17,B.Sc Chemistry,Failure,79,Enrolled
+1784,BiPC,59,49,65,76,52,53,59.0,B.Sc Biotechnology,Failure,66,Enrolled
+1785,MPC,97,61,53,37,78,81,67.83,B.Sc Computer Science,Failure,67,Enrolled
+1786,MPC,86,76,48,52,59,77,66.33,B.Sc Mathematics,Success,76,Enrolled
+1787,General,66,56,52,44,54,86,59.67,B.Sc Information Technology,Failure,72,Not Enrolled
+1788,MPC,76,54,83,35,90,52,65.0,B.Sc Computer Science,Failure,62,Enrolled
+1789,BiPC,57,45,91,85,67,81,71.0,B.Sc Chemistry,Success,77,Enrolled
+1790,BiPC,47,59,89,64,35,94,64.67,B.Sc Chemistry,Failure,53,Enrolled
+1791,BiPC,47,88,76,82,54,53,66.67,B.Sc Chemistry,Failure,76,Not Enrolled
+1792,MPC,79,66,47,59,79,68,66.33,B.Sc Computer Science,Failure,61,Enrolled
+1793,MPC,69,87,54,57,69,74,68.33,B.Sc Physics,Failure,77,Enrolled
+1794,MPC,50,85,70,41,97,58,66.83,BCA,Success,67,Enrolled
+1795,General,65,81,74,74,54,91,73.17,B.Sc Physics,Success,71,Enrolled
+1796,General,78,51,52,43,71,71,61.0,BCA,Failure,80,Enrolled
+1797,MPC,96,86,84,49,83,93,81.83,B.Sc Computer Science,Failure,78,Enrolled
+1798,BiPC,50,47,59,74,44,91,60.83,B.Sc Biotechnology,Success,69,Not Enrolled
+1799,BiPC,40,53,96,75,35,90,64.83,B.Sc Chemistry,Success,71,Enrolled
+1800,BiPC,61,55,94,89,39,56,65.67,B.Sc Chemistry,Success,72,Enrolled
+1801,BiPC,60,72,67,64,56,97,69.33,B.Sc Physics,Failure,82,Enrolled
+1802,General,86,84,58,53,70,98,74.83,B.Sc Mathematics,Success,72,Enrolled
+1803,MPC,62,54,90,40,76,94,69.33,B.Sc Computer Science,Success,64,Enrolled
+1804,MPC,82,47,50,60,56,90,64.17,BCA,Failure,71,Not Enrolled
+1805,MPC,76,50,42,40,50,55,52.17,B.Sc Information Technology,Failure,48,Not Enrolled
+1806,MPC,89,96,92,50,99,94,86.67,B.Sc Computer Science,Success,81,Enrolled
+1807,MPC,73,71,57,54,61,94,68.33,B.Sc Physics,Success,76,Enrolled
+1808,BiPC,48,64,95,65,57,50,63.17,B.Sc Chemistry,Failure,63,Enrolled
+1809,General,56,89,73,72,84,64,73.0,B.Sc Chemistry,Success,87,Enrolled
+1810,MPC,48,57,49,39,100,93,64.33,BCA,Failure,68,Not Enrolled
+1811,BiPC,55,47,97,70,38,73,63.33,B.Sc Chemistry,Success,67,Enrolled
+1812,MPC,96,93,71,38,52,97,74.5,B.Sc Mathematics,Success,72,Enrolled
+1813,MPC,46,76,74,37,57,65,59.17,BCA,Failure,81,Enrolled
+1814,MPC,57,92,85,42,70,57,67.17,BCA,Success,80,Enrolled
+1815,BiPC,50,59,79,72,39,87,64.33,B.Sc Chemistry,Failure,78,Not Enrolled
+1816,MPC,84,74,53,46,74,58,64.83,B.Sc Mathematics,Failure,48,Enrolled
+1817,MPC,62,57,63,36,58,94,61.67,BCA,Failure,75,Enrolled
+1818,MPC,74,74,68,59,60,71,67.67,B.Sc Physics,Success,81,Enrolled
+1819,MPC,95,85,81,53,60,85,76.5,B.Sc Mathematics,Failure,79,Enrolled
+1820,General,81,63,87,69,80,67,74.5,B.Sc Computer Science,Success,79,Enrolled
+1821,General,65,70,77,54,87,87,73.33,B.Sc Computer Science,Failure,63,Not Enrolled
+1822,General,76,52,52,72,80,52,64.0,B.Sc Computer Science,Success,70,Enrolled
+1823,General,56,78,81,45,65,85,68.33,BCA,Failure,91,Enrolled
+1824,MPC,58,53,64,42,68,91,62.67,BCA,Failure,71,Enrolled
+1825,BiPC,49,81,84,70,36,79,66.5,B.Sc Chemistry,Failure,68,Not Enrolled
+1826,MPC,95,68,82,57,79,90,78.5,B.Sc Computer Science,Success,85,Enrolled
+1827,MPC,89,66,75,44,52,77,67.17,B.Sc Mathematics,Failure,80,Enrolled
+1828,BiPC,54,88,68,96,40,71,69.5,B.Sc Biotechnology,Failure,69,Enrolled
+1829,General,73,53,57,63,74,79,66.5,BCA,Failure,75,Enrolled
+1830,MPC,80,90,46,57,85,63,70.17,B.Sc Computer Science,Success,61,Enrolled
+1831,BiPC,59,89,92,90,48,97,79.17,B.Sc Chemistry,Failure,75,Enrolled
+1832,General,82,77,67,44,53,73,66.0,B.Sc Mathematics,Success,56,Enrolled
+1833,BiPC,56,90,85,67,69,84,75.17,B.Sc Chemistry,Failure,74,Enrolled
+1834,MPC,88,89,93,41,54,79,74.0,B.Sc Mathematics,Success,68,Enrolled
+1835,MPC,49,51,52,38,67,94,58.5,BCA,Success,68,Enrolled
+1836,MPC,85,46,60,56,76,84,67.83,B.Sc Computer Science,Failure,63,Enrolled
+1837,MPC,92,86,43,41,68,54,64.0,B.Sc Mathematics,Success,77,Not Enrolled
+1838,General,83,71,76,61,87,91,78.17,B.Sc Computer Science,Success,65,Enrolled
+1839,BiPC,44,73,90,93,64,86,75.0,B.Sc Chemistry,Success,87,Enrolled
+1840,MPC,61,59,72,44,73,53,60.33,BCA,Success,69,Enrolled
+1841,General,89,60,84,51,68,61,68.83,BCA,Failure,80,Enrolled
+1842,BiPC,36,60,65,69,42,70,57.0,B.Sc Information Technology,Failure,67,Enrolled
+1843,MPC,58,80,87,56,52,70,67.17,B.Sc Information Technology,Failure,62,Enrolled
+1844,MPC,55,79,61,64,57,51,61.17,BCA,Failure,75,Enrolled
+1845,MPC,74,65,51,58,50,84,63.67,B.Sc Information Technology,Failure,70,Enrolled
+1846,BiPC,60,81,73,90,44,86,72.33,B.Sc Physics,Failure,82,Not Enrolled
+1847,MPC,52,91,72,39,52,93,66.5,B.Sc Information Technology,Failure,75,Enrolled
+1848,MPC,98,59,70,37,72,70,67.67,BCA,Success,92,Enrolled
+1849,BiPC,37,57,72,74,36,84,60.0,B.Sc Chemistry,Failure,57,Not Enrolled
+1850,General,82,75,62,60,81,88,74.67,B.Sc Computer Science,Success,65,Not Enrolled
+1851,General,73,75,59,63,77,74,70.17,B.Sc Computer Science,Success,58,Enrolled
+1852,MPC,73,80,47,58,63,78,66.5,B.Sc Physics,Failure,67,Enrolled
+1853,MPC,55,96,88,58,77,76,75.0,BCA,Success,81,Enrolled
+1854,MPC,58,64,72,45,83,54,62.67,BCA,Failure,83,Enrolled
+1855,MPC,45,71,82,48,67,61,62.33,BCA,Failure,84,Enrolled
+1856,BiPC,44,56,67,68,59,85,63.17,BCA,Failure,69,Not Enrolled
+1857,MPC,82,64,73,58,85,79,73.5,B.Sc Computer Science,Success,60,Not Enrolled
+1858,MPC,64,85,95,50,90,57,73.5,B.Sc Computer Science,Failure,73,Not Enrolled
+1859,MPC,76,89,83,35,65,57,67.5,B.Sc Mathematics,Failure,62,Enrolled
+1860,General,88,73,87,76,80,77,80.17,B.Sc Computer Science,Failure,81,Enrolled
+1861,BiPC,62,77,78,67,36,66,64.33,B.Sc Physics,Success,72,Enrolled
+1862,MPC,89,53,64,36,60,67,61.5,BCA,Success,57,Not Enrolled
+1863,General,53,68,68,80,83,54,67.67,B.Sc Biotechnology,Failure,83,Enrolled
+1864,MPC,51,83,90,52,60,70,67.67,BCA,Failure,89,Enrolled
+1865,BiPC,38,88,72,79,58,84,69.83,B.Sc Chemistry,Failure,71,Not Enrolled
+1866,MPC,78,63,65,50,99,76,71.83,B.Sc Computer Science,Success,63,Not Enrolled
+1867,MPC,54,77,56,60,62,85,65.67,BCA,Failure,79,Not Enrolled
+1868,BiPC,48,89,90,94,42,79,73.67,B.Sc Chemistry,Failure,82,Enrolled
+1869,MPC,46,75,64,57,69,73,64.0,BCA,Success,80,Enrolled
+1870,General,83,71,61,41,69,97,70.33,B.Sc Mathematics,Failure,86,Enrolled
+1871,General,59,64,69,53,58,58,60.17,BCA,Failure,69,Enrolled
+1872,BiPC,59,46,59,67,65,77,62.17,BCA,Success,66,Enrolled
+1873,BiPC,38,48,92,92,65,66,66.83,B.Sc Chemistry,Success,59,Enrolled
+1874,MPC,51,95,49,41,88,87,68.5,BCA,Failure,74,Enrolled
+1875,MPC,50,54,96,65,97,67,71.5,B.Sc Chemistry,Failure,78,Enrolled
+1876,MPC,77,94,88,42,89,82,78.67,B.Sc Computer Science,Success,87,Enrolled
+1877,BiPC,65,58,88,60,47,68,64.33,B.Sc Chemistry,Success,65,Not Enrolled
+1878,MPC,91,51,55,62,82,95,72.67,B.Sc Computer Science,Success,70,Enrolled
+1879,MPC,88,51,53,47,72,77,64.67,BCA,Success,76,Enrolled
+1880,MPC,65,52,71,51,57,58,59.0,BCA,Failure,79,Enrolled
+1881,MPC,91,47,47,50,70,57,60.33,BCA,Failure,88,Enrolled
+1882,BiPC,44,80,69,88,61,77,69.83,B.Sc Biotechnology,Success,69,Enrolled
+1883,General,80,73,61,83,50,81,71.33,B.Sc Mathematics,Failure,68,Enrolled
+1884,BiPC,47,54,62,65,60,94,63.67,BCA,Failure,83,Enrolled
+1885,General,60,54,73,61,62,62,62.0,B.Sc Chemistry,Failure,73,Not Enrolled
+1886,MPC,98,72,88,43,81,98,80.0,B.Sc Computer Science,Success,88,Enrolled
+1887,MPC,95,96,83,46,75,80,79.17,B.Sc Computer Science,Success,80,Not Enrolled
+1888,General,82,67,59,46,79,57,65.0,B.Sc Computer Science,Success,53,Enrolled
+1889,BiPC,61,51,56,68,38,54,54.67,B.Sc Information Technology,Failure,63,Enrolled
+1890,MPC,83,88,62,44,59,89,70.83,B.Sc Mathematics,Failure,80,Enrolled
+1891,BiPC,44,74,86,93,47,92,72.67,B.Sc Chemistry,Success,84,Enrolled
+1892,BiPC,48,46,89,94,37,57,61.83,B.Sc Chemistry,Success,71,Enrolled
+1893,MPC,74,47,44,52,61,92,61.67,BCA,Failure,81,Enrolled
+1894,BiPC,57,53,82,91,54,74,68.5,B.Sc Chemistry,Success,83,Enrolled
+1895,BiPC,50,79,98,95,65,85,78.67,B.Sc Chemistry,Failure,91,Enrolled
+1896,MPC,76,82,66,56,89,72,73.5,B.Sc Computer Science,Failure,75,Enrolled
+1897,MPC,82,47,50,46,73,97,65.83,BCA,Failure,76,Not Enrolled
+1898,BiPC,46,72,61,84,57,76,66.0,B.Sc Biotechnology,Success,71,Enrolled
+1899,MPC,86,64,79,64,55,94,73.67,B.Sc Chemistry,Success,87,Enrolled
+1900,MPC,46,79,62,49,52,92,63.33,B.Sc Information Technology,Failure,60,Enrolled
+1901,General,67,51,80,41,87,70,66.0,B.Sc Computer Science,Success,62,Enrolled
+1902,BiPC,45,89,61,91,48,81,69.17,B.Sc Biotechnology,Success,70,Not Enrolled
+1903,MPC,84,64,65,41,77,81,68.67,B.Sc Computer Science,Failure,63,Not Enrolled
+1904,MPC,99,79,55,43,68,53,66.17,B.Sc Mathematics,Success,77,Enrolled
+1905,General,89,55,87,77,56,71,72.5,B.Sc Chemistry,Success,80,Enrolled
+1906,BiPC,55,67,68,87,39,69,64.17,B.Sc Biotechnology,Failure,67,Enrolled
+1907,BiPC,43,71,67,80,60,89,68.33,B.Sc Biotechnology,Failure,59,Not Enrolled
+1908,BiPC,62,90,95,61,68,61,72.83,B.Sc Physics,Success,84,Enrolled
+1909,General,79,67,90,79,84,77,79.33,B.Sc Computer Science,Failure,81,Enrolled
+1910,MPC,57,68,71,42,59,59,59.33,BCA,Failure,86,Enrolled
+1911,General,76,70,54,53,90,76,69.83,B.Sc Computer Science,Success,61,Enrolled
+1912,MPC,88,83,57,42,75,57,67.0,B.Sc Computer Science,Success,62,Enrolled
+1913,BiPC,48,76,84,79,70,77,72.33,B.Sc Chemistry,Failure,81,Enrolled
+1914,MPC,53,46,58,60,100,67,64.0,BCA,Failure,86,Enrolled
+1915,General,81,51,53,60,55,88,64.67,BCA,Success,75,Enrolled
+1916,General,73,55,75,55,58,57,62.17,BCA,Failure,76,Enrolled
+1917,MPC,87,98,79,64,99,83,85.0,B.Sc Computer Science,Success,85,Not Enrolled
+1918,MPC,52,94,93,45,70,87,73.5,BCA,Failure,85,Enrolled
+1919,BiPC,40,54,68,87,41,63,58.83,B.Sc Biotechnology,Failure,55,Enrolled
+1920,MPC,82,48,73,46,84,94,71.17,B.Sc Computer Science,Failure,68,Enrolled
+1921,MPC,88,60,59,64,100,59,71.67,B.Sc Computer Science,Success,76,Enrolled
+1922,General,51,88,52,43,92,94,70.0,BCA,Failure,73,Enrolled
+1923,MPC,69,64,82,46,94,93,74.67,B.Sc Computer Science,Success,71,Not Enrolled
+1924,General,74,50,75,59,66,55,63.17,BCA,Failure,68,Not Enrolled
+1925,MPC,55,73,82,63,70,91,72.33,B.Sc Chemistry,Success,86,Enrolled
+1926,General,81,80,76,85,71,77,78.33,B.Sc Mathematics,Failure,67,Not Enrolled
+1927,General,66,82,54,66,72,88,71.33,B.Sc Physics,Failure,73,Enrolled
+1928,MPC,89,46,90,55,53,91,70.67,B.Sc Information Technology,Success,80,Enrolled
+1929,BiPC,45,57,80,60,54,86,63.67,B.Sc Chemistry,Success,82,Enrolled
+1930,BiPC,60,88,93,68,61,70,73.33,B.Sc Physics,Success,79,Not Enrolled
+1931,MPC,56,88,79,60,70,68,70.17,B.Sc Chemistry,Success,72,Enrolled
+1932,MPC,69,98,78,35,64,51,65.83,B.Sc Physics,Failure,85,Enrolled
+1933,BiPC,57,57,84,65,51,60,62.33,B.Sc Chemistry,Success,52,Not Enrolled
+1934,BiPC,65,68,60,69,45,86,65.5,B.Sc Information Technology,Success,48,Not Enrolled
+1935,MPC,74,97,85,38,81,64,73.17,B.Sc Computer Science,Failure,72,Enrolled
+1936,General,67,68,81,48,74,77,69.17,BCA,Failure,77,Enrolled
+1937,General,68,62,76,66,61,59,65.33,B.Sc Chemistry,Success,61,Not Enrolled
+1938,MPC,73,60,65,56,87,91,72.0,B.Sc Computer Science,Success,73,Enrolled
+1939,MPC,65,89,67,41,93,95,75.0,B.Sc Computer Science,Success,73,Enrolled
+1940,BiPC,36,80,61,64,38,71,58.33,B.Sc Information Technology,Failure,56,Enrolled
+1941,MPC,83,87,93,57,88,97,84.17,B.Sc Computer Science,Failure,70,Enrolled
+1942,BiPC,39,70,74,84,58,85,68.33,B.Sc Chemistry,Success,81,Enrolled
+1943,MPC,76,66,71,37,58,70,63.0,B.Sc Mathematics,Failure,68,Enrolled
+1944,MPC,65,47,50,62,81,67,62.0,B.Sc Computer Science,Failure,51,Not Enrolled
+1945,MPC,61,84,95,64,98,66,78.0,B.Sc Computer Science,Success,87,Enrolled
+1946,MPC,92,76,90,52,59,92,76.83,B.Sc Mathematics,Success,69,Enrolled
+1947,MPC,48,59,53,50,52,66,54.67,B.Sc Information Technology,Success,42,Not Enrolled
+1948,MPC,76,47,70,57,72,85,67.83,BCA,Success,74,Enrolled
+1949,General,59,57,72,53,55,68,60.67,BCA,Success,71,Enrolled
+1950,BiPC,53,87,91,77,48,50,67.67,B.Sc Chemistry,Failure,76,Enrolled
+1951,MPC,49,60,91,56,81,56,65.5,BCA,Failure,75,Enrolled
+1952,BiPC,61,68,80,67,41,70,64.5,B.Sc Chemistry,Success,73,Enrolled
+1953,General,92,80,79,57,90,88,81.0,B.Sc Computer Science,Success,66,Enrolled
+1954,MPC,84,73,62,58,96,86,76.5,B.Sc Computer Science,Success,83,Not Enrolled
+1955,General,68,70,53,75,54,88,68.0,B.Sc Physics,Success,73,Enrolled
+1956,MPC,94,70,47,62,51,63,64.5,B.Sc Mathematics,Success,74,Not Enrolled
+1957,MPC,93,86,51,44,57,81,68.67,B.Sc Mathematics,Failure,72,Not Enrolled
+1958,General,88,58,72,46,92,73,71.5,B.Sc Computer Science,Success,71,Enrolled
+1959,General,80,67,86,67,88,55,73.83,B.Sc Computer Science,Failure,74,Not Enrolled
+1960,BiPC,36,72,95,87,40,82,68.67,B.Sc Chemistry,Success,78,Enrolled
+1961,MPC,88,90,51,51,81,90,75.17,B.Sc Computer Science,Failure,76,Enrolled
+1962,BiPC,39,64,85,65,44,93,65.0,B.Sc Chemistry,Failure,81,Not Enrolled
+1963,BiPC,37,48,91,78,70,52,62.67,B.Sc Chemistry,Failure,70,Enrolled
+1964,MPC,74,87,88,61,86,66,77.0,B.Sc Computer Science,Success,79,Enrolled
+1965,BiPC,40,92,62,61,64,61,63.33,BCA,Failure,74,Enrolled
+1966,MPC,90,64,62,58,87,79,73.33,B.Sc Computer Science,Failure,80,Enrolled
+1967,General,71,61,63,45,61,97,66.33,BCA,Failure,72,Enrolled
+1968,BiPC,47,46,89,87,35,57,60.17,B.Sc Chemistry,Success,80,Enrolled
+1969,BiPC,44,92,97,85,66,89,78.83,B.Sc Chemistry,Failure,84,Enrolled
+1970,BiPC,39,50,74,85,43,50,56.83,B.Sc Chemistry,Success,44,Not Enrolled
+1971,BiPC,55,58,56,72,65,59,60.83,B.Sc Biotechnology,Failure,64,Enrolled
+1972,BiPC,59,50,67,94,54,79,67.17,B.Sc Biotechnology,Success,64,Enrolled
+1973,MPC,54,92,86,65,78,81,76.0,B.Sc Chemistry,Success,87,Enrolled
+1974,BiPC,36,81,73,72,60,71,65.5,B.Sc Chemistry,Success,65,Enrolled
+1975,BiPC,44,92,86,86,70,52,71.67,B.Sc Chemistry,Success,75,Enrolled
+1976,BiPC,57,76,98,99,49,53,72.0,B.Sc Chemistry,Success,61,Enrolled
+1977,MPC,49,62,83,63,76,80,68.83,B.Sc Chemistry,Success,71,Enrolled
+1978,BiPC,44,46,82,88,45,96,66.83,B.Sc Chemistry,Success,47,Enrolled
+1979,MPC,59,82,85,64,71,88,74.83,B.Sc Chemistry,Failure,68,Not Enrolled
+1980,BiPC,60,71,79,78,58,80,71.0,B.Sc Physics,Failure,83,Not Enrolled
+1981,BiPC,39,87,60,78,65,61,65.0,B.Sc Biotechnology,Success,75,Enrolled
+1982,MPC,71,76,61,41,65,85,66.5,B.Sc Physics,Success,76,Enrolled
+1983,General,72,60,61,42,82,54,61.83,B.Sc Computer Science,Success,42,Enrolled
+1984,MPC,80,59,73,45,66,72,65.83,BCA,Failure,77,Not Enrolled
+1985,BiPC,57,83,87,69,41,53,65.0,B.Sc Chemistry,Failure,71,Enrolled
+1986,BiPC,61,84,61,67,41,85,66.5,B.Sc Physics,Success,61,Enrolled
+1987,BiPC,57,55,78,73,53,78,65.67,B.Sc Chemistry,Failure,83,Enrolled
+1988,General,59,73,71,47,58,62,61.67,BCA,Failure,80,Enrolled
+1989,BiPC,51,66,85,75,53,60,65.0,B.Sc Chemistry,Success,69,Enrolled
+1990,BiPC,39,87,95,83,50,98,75.33,B.Sc Chemistry,Failure,82,Enrolled
+1991,MPC,96,72,68,63,76,79,75.67,B.Sc Computer Science,Failure,73,Enrolled
+1992,BiPC,57,54,83,61,35,83,62.17,B.Sc Chemistry,Failure,45,Enrolled
+1993,MPC,94,55,69,47,53,98,69.33,B.Sc Information Technology,Success,74,Not Enrolled
+1994,MPC,81,48,82,60,95,92,76.33,B.Sc Computer Science,Failure,66,Not Enrolled
+1995,MPC,88,89,77,58,69,97,79.67,B.Sc Mathematics,Success,73,Enrolled
+1996,General,83,89,59,68,75,91,77.5,B.Sc Computer Science,Success,71,Enrolled
+1997,BiPC,59,86,77,88,60,62,72.0,B.Sc Chemistry,Failure,89,Enrolled
+1998,BiPC,44,78,63,84,69,63,66.83,B.Sc Biotechnology,Success,76,Enrolled
+1999,BiPC,53,46,56,70,69,66,60.0,B.Sc Biotechnology,Success,55,Not Enrolled
+2000,BiPC,61,91,62,92,38,73,69.5,B.Sc Physics,Success,80,Enrolled
+2001,MPC,93,86,49,44,78,86,72.67,B.Sc Computer Science,Failure,80,Enrolled
+2002,General,87,86,90,74,92,88,86.17,B.Sc Computer Science,Success,87,Enrolled
+2003,BiPC,51,53,98,96,59,97,75.67,B.Sc Chemistry,Success,82,Enrolled
+2004,BiPC,57,51,84,83,44,77,66.0,B.Sc Chemistry,Failure,66,Enrolled
+2005,MPC,53,75,55,37,78,73,61.83,BCA,Failure,78,Enrolled
+2006,BiPC,55,82,71,85,66,77,72.67,B.Sc Chemistry,Failure,82,Enrolled
+2007,General,76,60,59,48,82,81,67.67,B.Sc Computer Science,Failure,70,Enrolled
+2008,BiPC,49,89,62,93,48,80,70.17,B.Sc Biotechnology,Success,79,Enrolled
+2009,BiPC,38,71,93,67,42,73,64.0,B.Sc Chemistry,Failure,78,Enrolled
+2010,MPC,68,64,65,44,69,81,65.17,BCA,Success,72,Enrolled
+2011,BiPC,41,64,58,86,53,61,60.5,B.Sc Biotechnology,Failure,75,Enrolled
+2012,MPC,67,49,44,50,76,86,62.0,B.Sc Computer Science,Success,55,Enrolled
+2013,MPC,69,75,95,61,96,88,80.67,B.Sc Computer Science,Success,89,Enrolled
+2014,BiPC,62,73,97,88,44,96,76.67,B.Sc Physics,Success,78,Not Enrolled
+2015,BiPC,45,59,79,86,60,84,68.83,B.Sc Chemistry,Success,87,Enrolled
+2016,MPC,62,86,47,57,60,51,60.5,B.Sc Physics,Failure,67,Not Enrolled
+2017,BiPC,37,52,96,95,70,62,68.67,B.Sc Chemistry,Failure,69,Enrolled
+2018,BiPC,51,57,88,96,65,51,68.0,B.Sc Chemistry,Success,70,Not Enrolled
+2019,MPC,46,62,92,42,63,95,66.67,BCA,Failure,76,Enrolled
+2020,MPC,79,83,62,53,75,52,67.33,B.Sc Computer Science,Success,65,Not Enrolled
+2021,MPC,56,71,43,45,83,74,62.0,BCA,Success,77,Enrolled
+2022,MPC,55,63,51,43,61,55,54.67,BCA,Success,57,Not Enrolled
+2023,BiPC,35,65,94,63,46,95,66.33,B.Sc Chemistry,Success,72,Enrolled
+2024,MPC,71,65,58,65,74,57,65.0,BCA,Success,89,Enrolled
+2025,BiPC,47,77,86,75,67,57,68.17,B.Sc Chemistry,Success,86,Enrolled
+2026,BiPC,55,46,85,64,61,64,62.5,B.Sc Chemistry,Failure,72,Enrolled
+2027,BiPC,59,51,98,97,50,85,73.33,B.Sc Chemistry,Failure,80,Enrolled
+2028,BiPC,41,85,60,88,67,59,66.67,B.Sc Biotechnology,Success,71,Not Enrolled
+2029,BiPC,36,80,82,94,63,50,67.5,B.Sc Chemistry,Failure,79,Not Enrolled
+2030,BiPC,43,48,55,70,65,88,61.5,B.Sc Biotechnology,Success,52,Not Enrolled
+2031,General,90,63,87,58,82,52,72.0,B.Sc Computer Science,Success,64,Enrolled
+2032,MPC,50,70,86,61,57,58,63.67,B.Sc Chemistry,Failure,51,Not Enrolled
+2033,General,63,89,82,83,70,71,76.33,B.Sc Physics,Success,85,Not Enrolled
+2034,BiPC,45,87,70,77,55,63,66.17,B.Sc Chemistry,Success,77,Enrolled
+2035,MPC,89,53,83,54,50,80,68.17,B.Sc Information Technology,Success,70,Enrolled
+2036,MPC,80,89,87,59,81,75,78.5,B.Sc Computer Science,Success,86,Enrolled
+2037,BiPC,56,46,89,64,63,57,62.5,B.Sc Chemistry,Success,54,Not Enrolled
+2038,General,72,74,61,47,50,79,63.83,B.Sc Physics,Success,54,Enrolled
+2039,MPC,92,46,90,56,67,95,74.33,BCA,Success,86,Enrolled
+2040,BiPC,65,59,69,79,66,73,68.5,B.Sc Biotechnology,Success,81,Enrolled
+2041,BiPC,61,45,68,98,47,90,68.17,B.Sc Biotechnology,Success,84,Not Enrolled
+2042,BiPC,56,80,65,91,47,97,72.67,B.Sc Biotechnology,Success,73,Enrolled
+2043,BiPC,39,53,92,64,39,66,58.83,B.Sc Chemistry,Failure,73,Not Enrolled
+2044,General,67,62,51,79,84,66,68.17,B.Sc Computer Science,Failure,61,Not Enrolled
+2045,MPC,72,86,85,36,91,70,73.33,B.Sc Computer Science,Success,67,Not Enrolled
+2046,MPC,88,78,71,46,81,83,74.5,B.Sc Computer Science,Failure,78,Not Enrolled
+2047,MPC,62,71,76,45,78,50,63.67,B.Sc Computer Science,Success,62,Enrolled
+2048,General,51,64,77,55,54,62,60.5,B.Sc Information Technology,Success,48,Enrolled
+2049,BiPC,60,75,56,66,62,51,61.67,B.Sc Physics,Failure,79,Enrolled
+2050,MPC,61,60,48,42,80,71,60.33,B.Sc Computer Science,Failure,65,Not Enrolled
+2051,BiPC,59,83,59,75,63,56,65.83,B.Sc Biotechnology,Failure,63,Enrolled
+2052,MPC,48,47,66,63,70,94,64.67,BCA,Success,79,Enrolled
+2053,General,78,53,69,80,89,77,74.33,B.Sc Computer Science,Success,74,Enrolled
+2054,BiPC,54,70,79,78,41,98,70.0,B.Sc Chemistry,Success,78,Not Enrolled
+2055,BiPC,49,74,55,99,59,77,68.83,B.Sc Biotechnology,Failure,68,Enrolled
+2056,MPC,88,95,43,51,79,71,71.17,B.Sc Computer Science,Failure,59,Enrolled
+2057,MPC,90,49,79,61,100,62,73.5,B.Sc Computer Science,Failure,68,Enrolled
+2058,BiPC,40,75,81,82,63,65,67.67,B.Sc Chemistry,Success,83,Enrolled
+2059,MPC,82,72,74,59,91,72,75.0,B.Sc Computer Science,Success,75,Not Enrolled
+2060,BiPC,44,64,85,69,56,73,65.17,B.Sc Chemistry,Failure,67,Enrolled
+2061,BiPC,61,60,58,69,67,85,66.67,BCA,Failure,83,Enrolled
+2062,MPC,57,85,54,37,100,71,67.33,BCA,Success,51,Enrolled
+2063,BiPC,62,89,93,89,56,87,79.33,B.Sc Physics,Success,90,Enrolled
+2064,MPC,66,55,48,63,79,52,60.5,B.Sc Computer Science,Failure,42,Not Enrolled
+2065,BiPC,42,84,84,74,48,80,68.67,B.Sc Chemistry,Failure,72,Not Enrolled
+2066,MPC,92,69,55,40,75,50,63.5,B.Sc Computer Science,Success,42,Enrolled
+2067,MPC,52,54,60,41,78,90,62.5,BCA,Failure,61,Not Enrolled
+2068,MPC,46,57,54,40,68,64,54.83,BCA,Failure,75,Enrolled
+2069,MPC,80,60,53,35,62,61,58.5,BCA,Failure,64,Not Enrolled
+2070,MPC,88,53,66,60,91,57,69.17,B.Sc Computer Science,Success,66,Enrolled
+2071,BiPC,65,87,78,83,45,83,73.5,B.Sc Physics,Failure,80,Not Enrolled
+2072,General,54,57,59,52,58,62,57.0,BCA,Failure,71,Enrolled
+2073,MPC,72,85,57,59,52,89,69.0,B.Sc Physics,Failure,76,Not Enrolled
+2074,MPC,54,65,57,55,53,67,58.5,B.Sc Information Technology,Failure,48,Not Enrolled
+2075,General,81,63,55,82,80,89,75.0,B.Sc Computer Science,Success,79,Enrolled
+2076,BiPC,49,76,78,92,68,61,70.67,B.Sc Chemistry,Success,73,Enrolled
+2077,BiPC,55,62,85,91,60,87,73.33,B.Sc Chemistry,Failure,66,Enrolled
+2078,General,78,65,75,59,63,77,69.5,B.Sc Mathematics,Failure,66,Enrolled
+2079,General,73,66,85,48,55,98,70.83,BCA,Success,90,Enrolled
+2080,MPC,82,47,71,54,82,71,67.83,B.Sc Computer Science,Success,70,Enrolled
+2081,MPC,96,76,62,47,67,51,66.5,B.Sc Mathematics,Success,63,Enrolled
+2082,BiPC,51,63,60,82,67,84,67.83,B.Sc Biotechnology,Failure,68,Not Enrolled
+2083,General,56,57,54,42,73,84,61.0,BCA,Success,69,Enrolled
+2084,MPC,64,92,94,56,99,67,78.67,B.Sc Computer Science,Success,88,Enrolled
+2085,MPC,99,93,87,52,97,66,82.33,B.Sc Computer Science,Success,81,Enrolled
+2086,General,75,75,87,40,91,80,74.67,B.Sc Computer Science,Failure,74,Not Enrolled
+2087,General,75,64,64,70,63,64,66.67,B.Sc Biotechnology,Failure,79,Enrolled
+2088,BiPC,62,50,76,89,55,62,65.67,B.Sc Chemistry,Success,74,Not Enrolled
+2089,MPC,73,73,96,35,85,73,72.5,B.Sc Computer Science,Success,65,Not Enrolled
+2090,MPC,92,45,73,61,92,72,72.5,B.Sc Computer Science,Success,65,Enrolled
+2091,BiPC,53,64,89,85,55,51,66.17,B.Sc Chemistry,Failure,71,Enrolled
+2092,MPC,66,81,82,64,88,88,78.17,B.Sc Computer Science,Success,74,Enrolled
+2093,MPC,70,49,76,41,74,80,65.0,BCA,Success,82,Enrolled
+2094,BiPC,56,55,60,79,41,85,62.67,B.Sc Biotechnology,Success,66,Not Enrolled
+2095,BiPC,64,57,66,61,39,74,60.17,B.Sc Information Technology,Success,71,Enrolled
+2096,BiPC,51,48,84,64,58,50,59.17,B.Sc Chemistry,Success,62,Not Enrolled
+2097,MPC,55,52,50,48,84,80,61.5,BCA,Failure,73,Enrolled
+2098,General,63,58,63,67,69,95,69.17,BCA,Failure,63,Enrolled
+2099,BiPC,57,57,92,79,67,93,74.17,B.Sc Chemistry,Success,86,Enrolled
+2100,General,78,54,75,55,88,83,72.17,B.Sc Computer Science,Success,70,Enrolled
+2101,BiPC,44,47,91,89,40,91,67.0,B.Sc Chemistry,Failure,81,Enrolled
+2102,BiPC,48,84,80,79,46,65,67.0,B.Sc Chemistry,Success,42,Not Enrolled
+2103,MPC,69,87,53,53,94,56,68.67,B.Sc Computer Science,Success,81,Not Enrolled
+2104,MPC,55,62,82,44,84,92,69.83,BCA,Failure,80,Enrolled
+2105,BiPC,38,71,86,73,70,73,68.5,B.Sc Chemistry,Success,83,Enrolled
+2106,BiPC,43,73,81,80,45,63,64.17,B.Sc Chemistry,Failure,59,Enrolled
+2107,MPC,89,88,89,47,79,71,77.17,B.Sc Computer Science,Failure,78,Not Enrolled
+2108,MPC,45,61,49,64,95,58,62.0,BCA,Success,63,Not Enrolled
+2109,BiPC,57,80,60,64,50,78,64.83,B.Sc Information Technology,Success,64,Not Enrolled
+2110,General,60,51,88,51,56,68,62.33,BCA,Success,87,Enrolled
+2111,MPC,87,93,42,43,93,59,69.5,B.Sc Computer Science,Success,61,Enrolled
+2112,BiPC,61,73,68,94,38,90,70.67,B.Sc Physics,Failure,79,Enrolled
+2113,BiPC,49,89,79,66,54,53,65.0,B.Sc Chemistry,Failure,78,Enrolled
+2114,MPC,57,60,65,41,65,55,57.17,BCA,Success,72,Enrolled
+2115,MPC,97,57,85,37,92,64,72.0,B.Sc Computer Science,Failure,68,Enrolled
+2116,General,92,60,60,66,52,82,68.67,B.Sc Information Technology,Success,78,Enrolled
+2117,BiPC,47,58,94,72,69,77,69.5,B.Sc Chemistry,Success,90,Enrolled
+2118,MPC,56,45,67,45,91,50,59.0,BCA,Failure,69,Enrolled
+2119,MPC,97,62,83,46,89,52,71.5,B.Sc Computer Science,Success,68,Enrolled
+2120,MPC,83,76,48,52,95,86,73.33,B.Sc Computer Science,Success,78,Not Enrolled
+2121,BiPC,45,89,98,84,43,61,70.0,B.Sc Chemistry,Failure,84,Not Enrolled
+2122,MPC,99,87,72,45,54,51,68.0,B.Sc Mathematics,Failure,78,Enrolled
+2123,MPC,85,92,56,53,82,95,77.17,B.Sc Computer Science,Failure,78,Enrolled
+2124,BiPC,59,60,74,67,62,65,64.5,B.Sc Chemistry,Failure,58,Enrolled
+2125,MPC,63,57,51,41,74,91,62.83,BCA,Success,85,Not Enrolled
+2126,BiPC,45,53,76,88,52,91,67.5,B.Sc Chemistry,Failure,63,Enrolled
+2127,BiPC,42,63,96,86,36,96,69.83,B.Sc Chemistry,Success,79,Enrolled
+2128,BiPC,54,89,98,75,49,74,73.17,B.Sc Chemistry,Success,74,Enrolled
+2129,BiPC,36,49,86,64,47,90,62.0,B.Sc Chemistry,Failure,66,Not Enrolled
+2130,MPC,56,82,77,64,100,63,73.67,B.Sc Chemistry,Success,82,Enrolled
+2131,BiPC,42,91,65,79,47,77,66.83,B.Sc Biotechnology,Success,73,Enrolled
+2132,MPC,73,85,54,62,67,80,70.17,B.Sc Physics,Success,80,Not Enrolled
+2133,MPC,55,75,70,51,77,89,69.5,BCA,Failure,89,Enrolled
+2134,General,80,51,74,45,77,98,70.83,B.Sc Computer Science,Failure,70,Enrolled
+2135,BiPC,49,61,66,95,59,69,66.5,B.Sc Biotechnology,Success,68,Enrolled
+2136,BiPC,41,53,76,64,65,59,59.67,B.Sc Chemistry,Failure,73,Enrolled
+2137,General,73,81,75,65,76,97,77.83,B.Sc Computer Science,Success,83,Enrolled
+2138,BiPC,64,71,59,97,37,57,64.17,B.Sc Physics,Success,57,Enrolled
+2139,MPC,72,61,91,58,98,72,75.33,B.Sc Computer Science,Success,76,Enrolled
+2140,BiPC,58,69,96,63,62,65,68.83,B.Sc Chemistry,Success,80,Enrolled
+2141,General,90,51,59,78,66,79,70.5,B.Sc Biotechnology,Failure,72,Enrolled
+2142,MPC,82,87,95,35,60,57,69.33,B.Sc Mathematics,Failure,81,Enrolled
+2143,General,75,87,55,52,83,77,71.5,B.Sc Computer Science,Success,65,Enrolled
+2144,BiPC,53,87,89,92,59,69,74.83,B.Sc Chemistry,Failure,82,Enrolled
+2145,General,55,56,90,62,86,59,68.0,B.Sc Chemistry,Success,73,Enrolled
+2146,BiPC,35,55,55,79,66,56,57.67,B.Sc Biotechnology,Success,58,Not Enrolled
+2147,BiPC,46,55,82,78,46,61,61.33,B.Sc Chemistry,Failure,54,Enrolled
+2148,MPC,52,73,78,40,63,62,61.33,BCA,Success,58,Enrolled
+2149,BiPC,62,73,81,76,41,90,70.5,B.Sc Physics,Success,87,Enrolled
+2150,MPC,62,49,63,53,51,65,57.17,B.Sc Information Technology,Failure,51,Not Enrolled
+2151,MPC,48,62,90,56,50,87,65.5,B.Sc Information Technology,Failure,61,Enrolled
+2152,MPC,95,45,66,51,88,98,73.83,B.Sc Computer Science,Success,46,Not Enrolled
+2153,BiPC,56,66,82,98,58,71,71.83,B.Sc Chemistry,Failure,73,Not Enrolled
+2154,General,92,75,74,43,89,72,74.17,B.Sc Computer Science,Failure,56,Not Enrolled
+2155,MPC,89,70,88,35,58,88,71.33,B.Sc Mathematics,Success,84,Enrolled
+2156,General,65,73,78,83,89,92,80.0,B.Sc Computer Science,Failure,83,Enrolled
+2157,BiPC,55,65,95,60,36,73,64.0,B.Sc Chemistry,Failure,62,Not Enrolled
+2158,BiPC,47,83,69,88,66,97,75.0,B.Sc Biotechnology,Success,91,Enrolled
+2159,MPC,75,87,96,63,94,56,78.5,B.Sc Computer Science,Failure,82,Enrolled
+2160,MPC,54,78,78,62,100,95,77.83,B.Sc Chemistry,Success,82,Enrolled
+2161,BiPC,40,80,98,79,64,78,73.17,B.Sc Chemistry,Failure,56,Enrolled
+2162,BiPC,38,55,68,75,40,77,58.83,B.Sc Biotechnology,Failure,80,Enrolled
+2163,General,70,74,67,56,64,92,70.5,B.Sc Physics,Success,64,Not Enrolled
+2164,MPC,53,79,82,50,96,55,69.17,BCA,Failure,67,Enrolled
+2165,MPC,81,94,80,55,54,71,72.5,B.Sc Mathematics,Success,81,Enrolled
+2166,BiPC,65,86,96,84,70,77,79.67,B.Sc Physics,Failure,94,Enrolled
+2167,MPC,50,52,47,58,71,87,60.83,BCA,Failure,82,Enrolled
+2168,MPC,68,53,96,65,70,74,71.0,B.Sc Chemistry,Failure,81,Enrolled
+2169,MPC,79,57,96,48,74,70,70.67,BCA,Failure,85,Enrolled
+2170,General,58,83,88,54,87,56,71.0,BCA,Success,87,Enrolled
+2171,BiPC,56,59,73,69,66,79,67.0,B.Sc Chemistry,Success,79,Enrolled
+2172,BiPC,51,65,93,62,54,94,69.83,B.Sc Chemistry,Success,78,Not Enrolled
+2173,BiPC,44,58,95,90,66,95,74.67,B.Sc Chemistry,Failure,82,Enrolled
+2174,General,59,63,64,51,53,81,61.83,B.Sc Information Technology,Failure,66,Enrolled
+2175,General,60,51,85,61,75,77,68.17,B.Sc Computer Science,Failure,53,Not Enrolled
+2176,BiPC,44,78,59,85,53,94,68.83,B.Sc Biotechnology,Failure,70,Not Enrolled
+2177,BiPC,62,65,63,66,38,95,64.83,B.Sc Information Technology,Success,53,Not Enrolled
+2178,BiPC,41,63,85,88,44,63,64.0,B.Sc Chemistry,Failure,68,Enrolled
+2179,BiPC,47,51,91,83,44,77,65.5,B.Sc Chemistry,Failure,61,Enrolled
+2180,MPC,67,75,53,38,53,82,61.33,B.Sc Physics,Failure,54,Not Enrolled
+2181,General,90,75,65,47,52,65,65.67,B.Sc Mathematics,Success,67,Enrolled
+2182,BiPC,59,92,96,71,59,94,78.5,B.Sc Chemistry,Failure,91,Enrolled
+2183,MPC,74,97,83,43,74,90,76.83,B.Sc Physics,Success,88,Enrolled
+2184,MPC,50,52,73,56,91,82,67.33,BCA,Success,65,Enrolled
+2185,General,80,67,56,51,87,74,69.17,B.Sc Computer Science,Success,52,Not Enrolled
+2186,MPC,81,53,48,37,70,95,64.0,BCA,Failure,82,Enrolled
+2187,MPC,97,89,43,52,75,84,73.33,B.Sc Computer Science,Failure,58,Enrolled
+2188,MPC,98,82,76,61,95,91,83.83,B.Sc Computer Science,Success,79,Enrolled
+2189,General,57,61,88,40,61,85,65.33,BCA,Success,81,Enrolled
+2190,MPC,81,58,83,37,60,85,67.33,BCA,Success,71,Not Enrolled
+2191,MPC,52,77,61,65,73,84,68.67,BCA,Success,81,Not Enrolled
+2192,BiPC,63,47,74,75,68,68,65.83,B.Sc Chemistry,Failure,58,Enrolled
+2193,BiPC,51,67,88,80,69,63,69.67,B.Sc Chemistry,Failure,71,Enrolled
+2194,MPC,47,57,51,62,69,63,58.17,BCA,Failure,71,Enrolled
+2195,MPC,67,62,50,54,96,77,67.67,B.Sc Computer Science,Success,43,Enrolled
+2196,MPC,55,70,71,65,55,66,63.67,B.Sc Chemistry,Failure,73,Not Enrolled
+2197,MPC,58,49,82,43,96,90,69.67,BCA,Failure,81,Enrolled
+2198,MPC,87,86,94,54,82,60,77.17,B.Sc Computer Science,Success,78,Enrolled
+2199,General,77,74,51,55,88,54,66.5,B.Sc Computer Science,Success,62,Enrolled
+2200,BiPC,46,66,59,86,40,71,61.33,B.Sc Biotechnology,Failure,76,Enrolled

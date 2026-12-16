@@ -1,0 +1,201 @@
+level,stream_or_degree,subjects,percentage,career_interest,target_course
+UG,Science,"physics, chemistry, maths, computer science",81.5,data analyst,BSC_CS_DA
+UG,Commerce,"commerce, accountancy, economics, business studies",48.5,tax consultant,BCOM_GEN
+PG,B.Sc Computer Science,"data structures, python, dbms, algorithms",59.3,big data engineer,MSC_DA
+UG,Science,"physics, chemistry, maths, computer science",58.0,full stack developer,BSC_CS_AI
+UG,Science,"physics, chemistry, biology, maths",91.6,lab analyst,BSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, computer science",57.9,ai engineer,BSC_CS_AI
+UG,Commerce,"commerce, accountancy, economics, business maths",55.3,chartered accountant,BCOM_PA
+UG,Commerce,"commerce, accountancy, economics, business studies",68.8,accountant,BCOM_GEN
+UG,Science,"physics, chemistry, maths, computer science",89.8,software developer,BSC_CS_AI
+UG,Science,"physics, chemistry, maths, computer science",46.6,programmer,BSC_CS
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",63.8,senior biochemist,MSC_BIOCHEM
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",60.0,systems programmer,MSC_CS
+UG,Science,"physics, chemistry, maths, computer science",90.2,software developer,BSC_CS_AI
+UG,Commerce,"commerce, accountancy, economics, business maths",56.2,chartered accountant,BCOM_PA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",85.0,quality assurance lead,MSC_MICROBIO
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",67.4,clinical investigator,MSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, business studies",69.3,accountant,BCOM_GEN
+UG,Arts,"english literature, history, political science, sociology",49.6,content strategist,BA_ENG
+PG,BCA,"java, web development, c++, software engineering",60.7,lead developer,MCA
+UG,Science,"physics, chemistry, biology, maths",76.2,lab analyst,BSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, computer applications",90.0,banker,BCOM_AF
+UG,Commerce,"commerce, accountancy, economics, computer applications",56.6,banker,BCOM_AF
+UG,Arts,"english literature, history, political science, sociology",70.1,copywriter,BA_ENG
+UG,Science,"physics, chemistry, maths, biology",79.5,actuary,BSC_MATH
+UG,Commerce,"commerce, accountancy, economics, computer applications",49.2,it executive,BCA
+UG,Science,"physics, chemistry, maths, computer science",42.6,web designer,BSC_CS
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",81.7,systems programmer,MSC_CS
+UG,Science,"physics, chemistry, maths, computer science",57.4,full stack developer,BSC_CS_AI
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",77.9,virologist,MSC_MICROBIO
+UG,Commerce,"commerce, accountancy, economics, business studies",74.2,marketing executive,BBA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",60.4,media strategist,MA_ENG
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",52.1,senior biochemist,MSC_BIOCHEM
+PG,B.Com,"corporate accounting, financial management, cost accounting",86.0,tax advisor,MCOM_CA
+UG,Commerce,"commerce, accountancy, economics, business maths",56.3,chartered accountant,BCOM_PA
+UG,Commerce,"commerce, accountancy, economics, business studies",50.0,marketing executive,BBA
+UG,Science,"physics, chemistry, biology, maths",81.9,biochemist,BSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, computer science",45.0,software developer,BSC_CS
+PG,BCA,"java, web development, c++, software engineering",58.4,cloud engineer,MCA
+UG,Science,"physics, chemistry, maths, computer science",93.8,data scientist,BSC_CS_DA
+UG,Commerce,"commerce, accountancy, economics, business studies",83.1,accountant,BCOM_GEN
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",79.7,systems programmer,MSC_CS
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",66.8,virologist,MSC_MICROBIO
+UG,Commerce,"commerce, accountancy, economics, business studies",60.3,hr manager,BBA
+UG,Science,"physics, chemistry, maths, computer science",58.7,ai engineer,BSC_CS_AI
+UG,Commerce,"commerce, accountancy, economics, business studies",49.7,business manager,BBA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",90.2,media strategist,MA_ENG
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",50.1,clinical investigator,MSC_BIOCHEM
+PG,BCA,"java, web development, c++, software engineering",85.0,cloud engineer,MCA
+UG,Commerce,"commerce, accountancy, economics, business studies",52.7,marketing executive,BBA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",58.2,virologist,MSC_MICROBIO
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",78.4,senior biochemist,MSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, business studies",62.2,banker,BCOM_GEN
+UG,Science,"physics, chemistry, maths, computer science",91.0,data scientist,BSC_CS_DA
+UG,Commerce,"commerce, accountancy, economics, business maths",63.9,chartered accountant,BCOM_PA
+UG,Commerce,"commerce, accountancy, economics, computer applications",59.7,financial analyst,BCOM_AF
+UG,Science,"physics, chemistry, maths, computer science",64.2,data scientist,BSC_CS_DA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",69.5,media strategist,MA_ENG
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",87.7,clinical investigator,MSC_BIOCHEM
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",64.8,research engineer,MSC_CS
+UG,Science,"physics, chemistry, biology, computer science",52.8,microbiologist,BSC_MICROBIO
+UG,Science,"physics, chemistry, biology, computer science",82.0,microbiologist,BSC_MICROBIO
+UG,Science,"physics, chemistry, maths, computer science",41.9,software developer,BSC_CS
+UG,Science,"physics, chemistry, maths, computer science",84.9,data scientist,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, biology",79.4,actuary,BSC_MATH
+PG,BA English,"british literature, literary criticism, linguistics, journalism",55.1,senior editor,MA_ENG
+UG,Science,"physics, chemistry, biology, maths",56.6,clinical researcher,BSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, business studies",66.4,marketing executive,BBA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",81.5,senior microbiologist,MSC_MICROBIO
+PG,BCA,"java, web development, c++, software engineering",71.5,lead developer,MCA
+PG,BCA,"java, web development, c++, software engineering",58.1,lead developer,MCA
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",75.7,research engineer,MSC_CS
+UG,Commerce,"commerce, accountancy, economics, computer applications",47.3,it executive,BCA
+UG,Science,"physics, chemistry, maths, computer science",78.2,machine learning engineer,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, computer science",89.2,ai engineer,BSC_CS_AI
+UG,Commerce,"commerce, accountancy, economics, computer applications",82.2,financial analyst,BCOM_AF
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",55.5,research engineer,MSC_CS
+UG,Science,"physics, chemistry, maths, computer science",40.4,programmer,BSC_CS
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",75.5,clinical investigator,MSC_BIOCHEM
+UG,Arts,"english literature, history, political science, sociology",76.0,copywriter,BA_ENG
+UG,Science,"physics, chemistry, maths, computer science",79.0,data analyst,BSC_CS_DA
+PG,BCA,"java, web development, c++, software engineering",56.3,cloud engineer,MCA
+UG,Science,"physics, chemistry, maths, computer science",82.2,data scientist,BSC_CS_DA
+UG,Science,"physics, chemistry, biology, maths",70.5,clinical researcher,BSC_BIOCHEM
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",69.6,senior microbiologist,MSC_MICROBIO
+UG,Science,"physics, chemistry, maths, computer science",85.4,data scientist,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, computer science",47.3,web designer,BSC_CS
+UG,Science,"physics, chemistry, maths, computer science",57.0,full stack developer,BSC_CS_AI
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",84.9,clinical investigator,MSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, computer science",57.8,machine learning engineer,BSC_CS_DA
+UG,Commerce,"commerce, accountancy, economics, business studies",84.8,hr manager,BBA
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",51.0,clinical investigator,MSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, computer applications",55.6,banker,BCOM_AF
+UG,Science,"physics, chemistry, maths, computer science",77.1,full stack developer,BSC_CS_AI
+PG,B.Sc Computer Science,"data structures, python, dbms, algorithms",83.5,data scientist,MSC_DA
+UG,Commerce,"commerce, accountancy, economics, computer applications",48.8,programmer,BCA
+UG,Science,"physics, chemistry, maths, computer science",89.4,data scientist,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, computer science",45.4,programmer,BSC_CS
+UG,Arts,"english literature, history, political science, sociology",58.6,content strategist,BA_ENG
+UG,Arts,"english literature, history, political science, sociology",59.2,editor,BA_ENG
+UG,Commerce,"commerce, accountancy, economics, computer applications",43.5,it executive,BCA
+UG,Science,"physics, chemistry, maths, computer science",43.8,programmer,BSC_CS
+UG,Commerce,"commerce, accountancy, economics, business studies",64.4,hr manager,BBA
+UG,Arts,"english literature, history, political science, sociology",64.0,copywriter,BA_ENG
+UG,Commerce,"commerce, accountancy, economics, computer applications",43.3,application support,BCA
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",79.3,clinical investigator,MSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, business studies",67.8,business manager,BBA
+UG,Commerce,"commerce, accountancy, economics, computer applications",82.0,banker,BCOM_AF
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",68.6,clinical investigator,MSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, business studies",65.3,accountant,BCOM_GEN
+UG,Commerce,"commerce, accountancy, economics, business studies",81.8,hr manager,BBA
+UG,Commerce,"commerce, accountancy, economics, business studies",63.1,banker,BCOM_GEN
+UG,Science,"physics, chemistry, maths, biology",62.8,statistician,BSC_MATH
+PG,BCA,"java, web development, c++, software engineering",51.0,software architect,MCA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",56.8,senior editor,MA_ENG
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",87.7,research engineer,MSC_CS
+UG,Science,"physics, chemistry, biology, computer science",59.5,food analyst,BSC_MICROBIO
+PG,BA English,"british literature, literary criticism, linguistics, journalism",86.1,senior editor,MA_ENG
+UG,Commerce,"commerce, accountancy, economics, business maths",73.6,auditor,BCOM_PA
+UG,Commerce,"commerce, accountancy, economics, computer applications",77.8,investment consultant,BCOM_AF
+UG,Science,"physics, chemistry, maths, computer science",78.4,machine learning engineer,BSC_CS_DA
+PG,B.Com,"corporate accounting, financial management, cost accounting",60.0,chief financial officer,MCOM_CA
+UG,Science,"physics, chemistry, maths, computer science",81.9,machine learning engineer,BSC_CS_DA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",73.9,quality assurance lead,MSC_MICROBIO
+UG,Arts,"english literature, history, political science, sociology",84.4,copywriter,BA_ENG
+UG,Commerce,"commerce, accountancy, economics, business studies",47.9,banker,BCOM_GEN
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",81.6,systems programmer,MSC_CS
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",63.6,research engineer,MSC_CS
+PG,BCA,"java, web development, c++, software engineering",51.0,software architect,MCA
+UG,Science,"physics, chemistry, biology, maths",61.6,clinical researcher,BSC_BIOCHEM
+UG,Science,"physics, chemistry, biology, computer science",66.0,microbiologist,BSC_MICROBIO
+UG,Science,"physics, chemistry, biology, maths",53.8,biochemist,BSC_BIOCHEM
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",70.8,senior biochemist,MSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, biology",94.5,operations analyst,BSC_MATH
+UG,Commerce,"commerce, accountancy, economics, business studies",52.2,marketing executive,BBA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",74.5,media strategist,MA_ENG
+UG,Science,"physics, chemistry, maths, computer science",43.7,software developer,BSC_CS
+UG,Science,"physics, chemistry, maths, biology",95.8,operations analyst,BSC_MATH
+PG,BA English,"british literature, literary criticism, linguistics, journalism",67.9,senior editor,MA_ENG
+UG,Science,"physics, chemistry, maths, computer science",42.1,programmer,BSC_CS
+UG,Commerce,"commerce, accountancy, economics, business studies",53.3,banker,BCOM_GEN
+UG,Arts,"english literature, history, political science, sociology",66.9,content strategist,BA_ENG
+UG,Science,"physics, chemistry, biology, maths",89.1,biochemist,BSC_BIOCHEM
+UG,Science,"physics, chemistry, biology, maths",84.3,lab analyst,BSC_BIOCHEM
+PG,BA English,"british literature, literary criticism, linguistics, journalism",79.5,public relations manager,MA_ENG
+UG,Science,"physics, chemistry, maths, computer science",63.7,full stack developer,BSC_CS_AI
+UG,Science,"physics, chemistry, maths, computer science",58.7,data analyst,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, biology",66.4,operations analyst,BSC_MATH
+UG,Science,"physics, chemistry, biology, computer science",67.5,research assistant,BSC_MICROBIO
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",81.1,systems programmer,MSC_CS
+UG,Science,"physics, chemistry, biology, maths",78.8,clinical researcher,BSC_BIOCHEM
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",52.9,clinical investigator,MSC_BIOCHEM
+PG,BCA,"java, web development, c++, software engineering",77.6,software architect,MCA
+PG,B.Com,"corporate accounting, financial management, cost accounting",76.8,audit manager,MCOM_CA
+UG,Arts,"english literature, history, political science, sociology",69.9,copywriter,BA_ENG
+UG,Science,"physics, chemistry, maths, computer science",59.5,data analyst,BSC_CS_DA
+UG,Commerce,"commerce, accountancy, economics, business maths",85.6,tax consultant,BCOM_PA
+PG,B.Sc Computer Science,"data structures, python, dbms, algorithms",71.6,big data engineer,MSC_DA
+UG,Science,"physics, chemistry, maths, computer science",68.5,full stack developer,BSC_CS_AI
+UG,Science,"physics, chemistry, biology, computer science",83.9,research assistant,BSC_MICROBIO
+UG,Science,"physics, chemistry, maths, biology",61.5,statistician,BSC_MATH
+UG,Science,"physics, chemistry, biology, computer science",58.1,research assistant,BSC_MICROBIO
+UG,Commerce,"commerce, accountancy, economics, computer applications",47.9,it executive,BCA
+UG,Commerce,"commerce, accountancy, economics, computer applications",61.1,investment consultant,BCOM_AF
+UG,Science,"physics, chemistry, biology, computer science",56.5,food analyst,BSC_MICROBIO
+PG,BCA,"java, web development, c++, software engineering",77.7,cloud engineer,MCA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",61.7,media strategist,MA_ENG
+PG,B.Sc Computer Science,"data structures, python, dbms, algorithms",70.4,analytics consultant,MSC_DA
+UG,Commerce,"commerce, accountancy, economics, computer applications",46.6,programmer,BCA
+UG,Arts,"english literature, history, political science, sociology",74.2,editor,BA_ENG
+PG,BA English,"british literature, literary criticism, linguistics, journalism",78.1,media strategist,MA_ENG
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",77.3,systems programmer,MSC_CS
+UG,Science,"physics, chemistry, maths, biology",91.3,operations analyst,BSC_MATH
+UG,Science,"physics, chemistry, biology, maths",72.2,biochemist,BSC_BIOCHEM
+UG,Commerce,"commerce, accountancy, economics, computer applications",60.6,banker,BCOM_AF
+UG,Science,"physics, chemistry, biology, maths",60.2,lab analyst,BSC_BIOCHEM
+PG,B.Sc Biochemistry,"molecular biology, immunology, enzymology, genetics",75.7,senior biochemist,MSC_BIOCHEM
+PG,B.Com,"corporate accounting, financial management, cost accounting",62.4,chief financial officer,MCOM_CA
+UG,Science,"physics, chemistry, maths, computer science",44.0,programmer,BSC_CS
+PG,B.Com,"corporate accounting, financial management, cost accounting",59.6,audit manager,MCOM_CA
+UG,Commerce,"commerce, accountancy, economics, computer applications",45.5,application support,BCA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",75.0,quality assurance lead,MSC_MICROBIO
+UG,Science,"physics, chemistry, biology, maths",58.3,lab analyst,BSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, computer science",64.2,data scientist,BSC_CS_DA
+PG,B.Sc Microbiology,"virology, bacteriology, microbial genetics, immunology",84.2,virologist,MSC_MICROBIO
+UG,Arts,"english literature, history, political science, sociology",64.2,content strategist,BA_ENG
+UG,Commerce,"commerce, accountancy, economics, business studies",85.7,banker,BCOM_GEN
+PG,B.Com,"corporate accounting, financial management, cost accounting",78.8,tax advisor,MCOM_CA
+PG,BA English,"british literature, literary criticism, linguistics, journalism",51.6,public relations manager,MA_ENG
+PG,BA English,"british literature, literary criticism, linguistics, journalism",69.9,public relations manager,MA_ENG
+PG,BA English,"british literature, literary criticism, linguistics, journalism",60.4,senior editor,MA_ENG
+UG,Science,"physics, chemistry, maths, computer science",73.3,machine learning engineer,BSC_CS_DA
+UG,Science,"physics, chemistry, maths, biology",59.9,operations analyst,BSC_MATH
+UG,Science,"physics, chemistry, maths, biology",74.1,operations analyst,BSC_MATH
+UG,Science,"physics, chemistry, biology, maths",68.9,lab analyst,BSC_BIOCHEM
+UG,Science,"physics, chemistry, biology, maths",61.8,clinical researcher,BSC_BIOCHEM
+UG,Science,"physics, chemistry, maths, computer science",46.3,programmer,BSC_CS
+UG,Science,"physics, chemistry, maths, computer science",89.1,ai engineer,BSC_CS_AI
+PG,B.Sc Computer Science,"c++, operating systems, computer networks, java",58.8,systems programmer,MSC_CS
+PG,B.Com,"corporate accounting, financial management, cost accounting",56.1,chief financial officer,MCOM_CA
+UG,Commerce,"commerce, accountancy, economics, business studies",46.1,banker,BCOM_GEN

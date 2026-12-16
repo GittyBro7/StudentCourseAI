@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRCW AI Course & Admission Platform</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root {
+      /* Official SRCW Dark Green & Gold Identity */
+      --srcw-darkgreen: #005A36;
+      --srcw-deepgreen: #004428;
+      --srcw-lightgreen-bg: #f2f8f5;
+      --srcw-gold: #c99700;
+      --srcw-gold-light: #fff9e6;
+      --srcw-border: #d2e3dc;
+      --srcw-card: #ffffff;
+      --srcw-text: #1b2e25;
+    }
+
+    body {
+      background-color: var(--srcw-lightgreen-bg);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--srcw-text);
+    }
+
+    /* Top Institutional Header Bar */
+    .srcw-header-banner {
+      background: #ffffff;
+      border: 1px solid var(--srcw-border);
+      border-top: 5px solid var(--srcw-darkgreen);
+      border-radius: 12px;
+      padding: 16px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 14px rgba(0, 90, 54, 0.08);
+    }
+
+    .srcw-crest-svg {
+      width: 58px;
+      height: 70px;
+      flex-shrink: 0;
+    }
+
+    .srcw-title {
+      color: var(--srcw-darkgreen);
+      font-size: 1.42rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .srcw-subtitle {
+      color: var(--srcw-darkgreen);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .srcw-affiliation {
+      font-size: 0.78rem;
+      color: #526b60;
+    }
+
+    /* Cards */
+    .srcw-card {
+      background: var(--srcw-card);
+      border: 1px solid var(--srcw-border);
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 70, 40, 0.04);
+      padding: 22px;
+    }
+
+    .srcw-card-header-bar {
+      border-left: 4px solid var(--srcw-darkgreen);
+      padding-left: 10px;
+      margin-bottom: 18px;
+    }
+
+    /* Admission Level Toggle Buttons */
+    .btn-check:checked + .btn-srcw-toggle {
+      background-color: var(--srcw-darkgreen) !important;
+      color: #ffffff !important;
+      border-color: var(--srcw-darkgreen) !important;
+      font-weight: 600;
+    }
+
+    .btn-srcw-toggle {
+      color: var(--srcw-darkgreen);
+      border-color: var(--srcw-darkgreen);
+    }
+
+    .btn-srcw-toggle:hover {
+      background-color: #e6f2ec;
+      color: var(--srcw-darkgreen);
+    }
+
+    /* Action Buttons */
+    .btn-srcw-primary {
+      background-color: var(--srcw-darkgreen);
+      border-color: var(--srcw-darkgreen);
+      color: #ffffff;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-srcw-primary:hover {
+      background-color: var(--srcw-deepgreen);
+      border-color: var(--srcw-deepgreen);
+      color: #ffffff;
+    }
+
+    .btn-srcw-gold {
+      background-color: var(--srcw-gold);
+      border-color: var(--srcw-gold);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .btn-srcw-gold:hover {
+      background-color: #ab7f00;
+      border-color: #ab7f00;
+      color: #ffffff;
+    }
+
+    /* Course Cards */
+    .course-item {
+      border: 1px solid var(--srcw-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      background: #ffffff;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .course-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 90, 54, 0.08);
+      border-color: var(--srcw-darkgreen);
+    }
+
+    .badge-srcw-green {
+      background-color: var(--srcw-darkgreen);
+      color: #fff;
+    }
+
+    .badge-srcw-gold {
+      background-color: var(--srcw-gold);
+      color: #fff;
+      font-weight: 700;
+    }
+
+    /* Chat Window */
+    .chat-box {
+      height: 380px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid var(--srcw-border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .msg-user {
+      background: #e6f4ed;
+      color: var(--srcw-deepgreen);
+      border-radius: 10px 10px 2px 10px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      text-align: right;
+      max-width: 85%;
+      margin-left: auto;
+      font-weight: 500;
+    }
+
+    .msg-bot {
+      background: #fbfdfc;
+      color: var(--srcw-text);
+      border: 1px solid var(--srcw-border);
+      border-left: 4px solid var(--srcw-darkgreen);
+      border-radius: 2px 10px 10px 10px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      text-align: left;
+      line-height: 1.55;
+    }
+
+    .msg-bot strong {
+      color: var(--srcw-darkgreen);
+    }
+
+    .btn-apply {
+      background: transparent;
+      border: 1px solid var(--srcw-darkgreen);
+      color: var(--srcw-darkgreen);
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-apply:hover {
+      background: var(--srcw-darkgreen);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="py-3">
+  <div class="container">
+    
+    <!-- Header with Official SRCW Logo Crest -->
+    <div class="srcw-header-banner d-flex flex-wrap justify-content-between align-items-center">
+      <div class="d-flex align-items-center">
+        <!-- SVG Vector Crest matching SRCW Shield & SNR Emblem -->
+        <svg class="srcw-crest-svg me-3" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 10 H90 V70 C90 95 50 115 50 115 C50 115 10 95 10 70 Z" fill="#005A36" stroke="#c99700" stroke-width="4"/>
+          <path d="M16 16 H84 V68 C84 89 50 106 50 106 C50 106 16 89 16 68 Z" fill="none" stroke="#c99700" stroke-width="1.8"/>
+          <text x="50" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="1">SRCW</text>
+          <circle cx="50" cy="54" r="3" fill="#c99700"/>
+          <circle cx="43" cy="54" r="2.5" fill="#ffffff"/>
+          <circle cx="57" cy="54" r="2.5" fill="#ffffff"/>
+          <circle cx="50" cy="47" r="2.5" fill="#ffffff"/>
+          <circle cx="50" cy="61" r="2.5" fill="#ffffff"/>
+          <path d="M30 92 C30 75 70 75 70 92 Z" fill="none" stroke="#ffffff" stroke-width="2"/>
+          <line x1="50" y1="75" x2="50" y2="92" stroke="#ffffff" stroke-width="1.5"/>
+          <line x1="38" y1="80" x2="38" y2="92" stroke="#ffffff" stroke-width="1.5"/>
+          <line x1="62" y1="80" x2="62" y2="92" stroke="#ffffff" stroke-width="1.5"/>
+        </svg>
+
+        <div>
+          <h1 class="srcw-title">SRI RAMAKRISHNA COLLEGE OF ARTS & SCIENCE FOR WOMEN</h1>
+          <div class="srcw-subtitle">An Autonomous Institution</div>
+          <div class="srcw-affiliation">Affiliated to Bharathiar University • AICTE Approved • Re-accredited with 'A+' by NAAC</div>
+        </div>
+      </div>
+
+      <div class="mt-2 mt-md-0">
+        <button class="btn btn-srcw-gold me-2 shadow-sm" data-bs-toggle="modal" data-bs-target="#showcaseModal">
+          <i class="bi bi-trophy-fill me-1"></i> Achievements & Ranking
+        </button>
+        <a href="/college" class="btn btn-outline-success border-2 fw-semibold" style="color: var(--srcw-darkgreen);">
+          <i class="bi bi-shield-lock-fill me-1"></i> Admin Portal
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="row g-4">
+      <!-- Left Column: Student Profile Registration -->
+      <div class="col-lg-5">
+        <div class="srcw-card">
+          <div class="srcw-card-header-bar">
+            <h4 class="mb-0 fw-bold" style="color: var(--srcw-darkgreen);">Candidate Registration & Profile</h4>
+            <small class="text-muted">Enter qualifying credentials for program evaluation</small>
+          </div>
+
+          <form id="profileForm">
+            <!-- Level Selector -->
+            <div class="mb-3">
+              <label class="form-label fw-bold small text-secondary">Target Admission Level</label>
+              <div class="btn-group w-100" role="group">
+                <input type="radio" class="btn-check" name="levelOption" id="optUG" value="UG" checked onchange="toggleLevel()">
+                <label class="btn btn-srcw-toggle" for="optUG">Undergraduate (After 12th)</label>
+
+                <input type="radio" class="btn-check" name="levelOption" id="optPG" value="PG" onchange="toggleLevel()">
+                <label class="btn btn-srcw-toggle" for="optPG">Postgraduate (After Degree)</label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Mobile Number</label>
+              <input type="text" id="phone" class="form-control" placeholder="e.g. 9876543210" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Candidate Full Name</label>
+              <input type="text" id="name" class="form-control" placeholder="e.g. Rupali Goswami" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold" id="streamLabel">12th Grade Stream</label>
+              <input type="text" id="streamInput" class="form-control" placeholder="e.g. Science, Commerce, Arts" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold" id="subjectLabel">12th Subjects (comma-separated)</label>
+              <input type="text" id="subjects" class="form-control" placeholder="e.g. Physics, Chemistry, Maths, Biology" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold" id="scoreLabel">12th Aggregate Percentage (%)</label>
+              <input type="number" id="percentage" class="form-control" placeholder="e.g. 84.5" min="0" max="100" step="0.1" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Career Aspiration / Target Domain</label>
+              <input type="text" id="career" class="form-control" placeholder="e.g. Data Analyst, Software Engineer, Biochemist" required>
+            </div>
+
+            <button type="submit" class="btn btn-srcw-primary w-100 py-2 shadow-sm">
+              <i class="bi bi-cpu-fill me-1"></i> Check Course Matches & Admission Odds
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right Column: Recommendations & AI Counselor -->
+      <div class="col-lg-7">
+        <!-- Eligible Programs with ML Scores -->
+        <div class="srcw-card mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="srcw-card-header-bar mb-0">
+              <h5 class="mb-0 fw-bold" style="color: var(--srcw-darkgreen);">Eligible Programs & Admission Probability</h5>
+            </div>
+            <span class="badge bg-light text-success border border-success">Random Forest: 94% Accuracy</span>
+          </div>
+
+          <div id="courseList" class="text-muted small">
+            Submit your academic credentials on the left to see eligible programs, suitability matches, and predicted enrollment probability.
+          </div>
+        </div>
+
+        <!-- AI Counselor -->
+        <div class="srcw-card">
+          <div class="srcw-card-header-bar mb-3">
+            <h5 class="mb-0 fw-bold" style="color: var(--srcw-darkgreen);">SRCW Academic & Career Counselor</h5>
+            <small class="text-muted">Direct interactive guidance on department tracks, career scope, and postgraduate ladders</small>
+          </div>
+
+          <div id="chatBox" class="chat-box mb-3">
+            <div class="msg-bot">
+              <strong>Counselor AI:</strong><br>
+              Welcome to Sri Ramakrishna College of Arts & Science for Women. Ask me about our courses, career progression pathways, or higher study opportunities!
+            </div>
+          </div>
+
+          <div class="input-group">
+            <input type="text" id="userQuery" class="form-control" placeholder="e.g. What are the career paths if I choose B.Sc Mathematics?">
+            <button id="sendBtn" class="btn btn-srcw-primary px-4" type="button">
+              <i class="bi bi-send-fill me-1"></i> Send
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Showcase Modal -->
+  <div class="modal fade" id="showcaseModal" tabindex="-1" aria-labelledby="showcaseModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0">
+        <div class="modal-header text-white" style="background: var(--srcw-darkgreen); border-bottom: 3px solid var(--srcw-gold);">
+          <div class="d-flex align-items-center">
+            <h5 class="modal-title fw-bold" id="showcaseModalLabel">
+              🏛️ Sri Ramakrishna College of Arts & Science for Women
+            </h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-3 text-center mb-4">
+            <div class="col-4">
+              <div class="p-3 rounded border" style="background: var(--srcw-gold-light); border-color: var(--srcw-gold) !important;">
+                <h3 class="fw-bold mb-0" style="color: var(--srcw-gold);">A+</h3>
+                <small class="fw-semibold text-secondary">NAAC Accreditation</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-3 rounded border" style="background: #e8f5ee; border-color: #8ed0af !important;">
+                <h3 class="fw-bold mb-0" style="color: var(--srcw-darkgreen);">94%+</h3>
+                <small class="fw-semibold text-secondary">Campus Placements</small>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-3 rounded border" style="background: #f8fafc; border-color: #cbd5e1 !important;">
+                <h3 class="fw-bold mb-0" style="color: #2b4337;">Autonomous</h3>
+                <small class="fw-semibold text-secondary">Bharathiar University</small>
+              </div>
+            </div>
+          </div>
+
+          <h6 class="fw-bold" style="color: var(--srcw-darkgreen);">Institutional Heritage & Academic Highlights:</h6>
+          <ul class="text-secondary small">
+            <li><strong>Managed by SNR Sons Charitable Trust:</strong> One of Coimbatore's foremost philanthropic and educational trusts, advancing women's empowerment through quality higher education.</li>
+            <li><strong>Advanced Labs:</strong> Specialized Artificial Intelligence & Machine Learning Innovation Studios, DST-FIST Supported Science Labs, and Clinical Diagnostics units.</li>
+            <li><strong>Corporate Recruiter Network:</strong> TCS, Infosys, Cognizant, Wipro, Accenture, Ernst & Young, Deloitte, and premier clinical diagnostic firms.</li>
+            <li><strong>Academic Progression:</strong> Dual-level integrated UG-to-PG pipelines with personalized mentoring and career ladder counseling.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const API_BASE = "http://127.0.0.1:8000";
+
+    function getSelectedLevel() {
+      const checked = document.querySelector('input[name="levelOption"]:checked');
+      return checked ? checked.value : "UG";
+    }
+
+    function toggleLevel() {
+      const level = getSelectedLevel();
+      if (level === "UG") {
+        document.getElementById("streamLabel").innerText = "12th Grade Stream";
+        document.getElementById("streamInput").placeholder = "e.g. Science, Commerce, Arts";
+        document.getElementById("subjectLabel").innerText = "12th Subjects (comma-separated)";
+        document.getElementById("scoreLabel").innerText = "12th Aggregate Percentage (%)";
+      } else {
+        document.getElementById("streamLabel").innerText = "Undergraduate Degree";
+        document.getElementById("streamInput").placeholder = "e.g. BCA, B.Sc Computer Science, B.Com, BBA";
+        document.getElementById("subjectLabel").innerText = "UG Major / Key Subjects";
+        document.getElementById("scoreLabel").innerText = "Undergraduate CGPA / Percentage (%)";
+      }
+    }
+
+    function formatResponse(text) {
+      if (!text) return "";
+      return text
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/^\s*[-•]\s+(.*)$/gm, '• $1')
+        .replace(/\n/g, '<br>');
+    }
+
+    // Submit Profile & Evaluate
+    document.getElementById("profileForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const level = getSelectedLevel();
+      const payload = {
+        phone: document.getElementById("phone").value.trim(),
+        name: document.getElementById("name").value.trim(),
+        level: level,
+        stream: document.getElementById("streamInput").value.trim(),
+        subjects: document.getElementById("subjects").value.split(",").map(s => s.trim()),
+        percentage: parseFloat(document.getElementById("percentage").value) || 0,
+        career_interest: document.getElementById("career").value.trim()
+      };
+
+      try {
+        const res = await fetch(`${API_BASE}/api/evaluate`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        
+        const courseList = document.getElementById("courseList");
+
+        // 1. Cross-field contradiction or input error
+        if (data.error) {
+          courseList.innerHTML = `
+            <div class="alert alert-danger p-3 border-danger shadow-sm">
+              <i class="bi bi-exclamation-triangle-fill me-2 fs-5"></i>
+              <strong>Inconsistent Credentials:</strong> ${data.error}
+            </div>
+          `;
+          return;
+        }
+
+        // 2. Display matched courses with real-time seat counts & advisories
+        if (data.eligible_courses && data.eligible_courses.length > 0) {
+          courseList.innerHTML = data.eligible_courses.map(c => `
+            <div class="course-item">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <div>
+                  <span class="badge badge-srcw-green me-2">${c.level}</span>
+                  <strong style="color: var(--srcw-darkgreen); font-size: 1rem;">${c.course_name}</strong>
+                </div>
+                <div>
+                  <span class="badge bg-danger me-1">⚡ Only <span id="seats-${c.course_id}">${c.seats_left || 4}</span> Seats Left</span>
+                  <span class="badge ${c.is_below_average ? 'bg-warning text-dark' : 'bg-success'} me-1">${c.match_score}% Match</span>
+                  <span class="badge badge-srcw-gold">Odds: ${c.enrollment_probability || 70}%</span>
+                </div>
+              </div>
+              <div class="small my-2 ${c.is_below_average ? 'text-danger fw-semibold' : 'text-secondary'}">
+                ${c.advice_note}
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                <span class="text-muted" style="font-size: 0.78rem;">
+                  <strong>Career Tracks:</strong> ${(c.career_tracks || []).slice(0, 3).join(", ")}
+                </span>
+                <button id="btn-${c.course_id}" class="btn btn-sm btn-apply" onclick="applyCourse('${c.course_name}', '${c.course_id}')">
+                  <i class="bi bi-pencil-square me-1"></i> Apply for Admission
+                </button>
+              </div>
+            </div>
+          `).join("");
+        } else {
+          courseList.innerHTML = `
+            <div class="alert alert-warning p-3 shadow-sm">
+              <i class="bi bi-info-circle-fill me-2"></i>
+              <strong>No Eligible Programs Found:</strong> No ${level} courses match this specific combination of stream, subjects, score, and career interest. Please check the fields entered or consult the AI Counselor.
+            </div>
+          `;
+        }
+      } catch (err) {
+        console.error("Evaluate error:", err);
+        document.getElementById("courseList").innerHTML = `<span class="text-danger">Failed to connect to recommendation service.</span>`;
+      }
+    });
+
+    // Real-Time Seat Application Workflow
+    async function applyCourse(courseName, courseId) {
+      const phone = document.getElementById("phone").value.trim();
+      if (!phone) {
+        alert("Please enter your mobile number in the form first.");
+        return;
+      }
+
+      try {
+        const res = await fetch(`${API_BASE}/api/apply`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ phone: phone, course_name: courseName })
+        });
+        const data = await res.json();
+        
+        if (data.status === "success") {
+          const seatElem = document.getElementById(`seats-${courseId}`);
+          if (seatElem) seatElem.innerText = data.remaining_seats;
+          const btnElem = document.getElementById(`btn-${courseId}`);
+          if (btnElem) {
+            btnElem.innerText = "✓ Application Submitted";
+            btnElem.classList.replace("btn-apply", "btn-success");
+            btnElem.disabled = true;
+          }
+          alert(`🎉 Application Confirmed!\n\n${data.message}\nRemaining Seats: ${data.remaining_seats}`);
+        } else {
+          alert(`Notice: ${data.message}`);
+        }
+      } catch (err) {
+        console.error("Apply error:", err);
+        alert("Could not process application at this time.");
+      }
+    }
+
+    // Chatbot Function
+    async function handleChat() {
+      const queryInput = document.getElementById("userQuery");
+      const text = queryInput.value.trim();
+      if (!text) return;
+
+      const chatBox = document.getElementById("chatBox");
+      const sendBtn = document.getElementById("sendBtn");
+
+      chatBox.innerHTML += `<div class="msg-user"><strong>You:</strong> ${text}</div>`;
+      queryInput.value = "";
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      const tempId = "msg-" + Date.now();
+      chatBox.innerHTML += `<div class="msg-bot" id="${tempId}"><em>Consulting SRCW academic guidelines...</em></div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      sendBtn.disabled = true;
+
+      const payload = {
+        level: getSelectedLevel(),
+        stream: document.getElementById("streamInput").value.trim() || "General",
+        subjects: document.getElementById("subjects").value
+          ? document.getElementById("subjects").value.split(",").map(s => s.trim())
+          : ["General"],
+        percentage: parseFloat(document.getElementById("percentage").value) || 60.0,
+        query: text
+      };
+
+      try {
+        const res = await fetch(`${API_BASE}/api/chat`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        
+        const tempMsg = document.getElementById(tempId);
+        if (tempMsg) {
+          tempMsg.innerHTML = `<strong>Counselor AI:</strong><br>${formatResponse(data.reply)}`;
+        }
+      } catch (err) {
+        console.error("Chat error:", err);
+        const tempMsg = document.getElementById(tempId);
+        if (tempMsg) {
+          tempMsg.innerHTML = `<span class="text-danger">Service connection error. Check terminal console.</span>`;
+        }
+      } finally {
+        sendBtn.disabled = false;
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }
+    }
+
+    document.getElementById("sendBtn").addEventListener("click", handleChat);
+    document.getElementById("userQuery").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        handleChat();
+      }
+    });
+  </script>
+</body>
+</html>
